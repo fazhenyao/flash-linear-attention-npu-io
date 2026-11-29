@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-11-29T12:20:16+08:00",
+  "generatedAt": "2026-11-29T22:41:18+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 879,
+  "total": 880,
   "items": [
+    {
+      "number": 1437,
+      "title": "feat: 增加 GDN 反向融合算子调用示例（use_composite_core 统一前后向）",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1437",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-11-29T14:38:34Z",
+      "createdAt": "2026-11-29T14:18:36Z",
+      "headRef": "add-gdn-bwd-fused-example",
+      "labels": []
+    },
     {
       "number": 1436,
       "title": "ci: 独立接入 A2/A5 算子 ATK 框架和逐用例结果缓存",
@@ -23,7 +35,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-28T12:31:53Z",
+      "updatedAt": "2026-11-29T08:11:56Z",
       "createdAt": "2026-11-28T11:35:44Z",
       "headRef": "fix/chunk32-ntd-scheduling-main",
       "labels": []
@@ -35,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-28T12:32:00Z",
+      "updatedAt": "2026-11-29T08:11:56Z",
       "createdAt": "2026-11-28T11:35:14Z",
       "headRef": "fix/chunk32-ntd-scheduling-v26.10.0",
       "labels": []
