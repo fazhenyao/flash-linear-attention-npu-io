@@ -1,19 +1,67 @@
 {
-  "generatedAt": "2026-11-30T12:52:35+08:00",
+  "generatedAt": "2026-12-01T01:38:56+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 883,
+  "total": 887,
   "items": [
     {
-      "number": 1440,
-      "title": "ci: 将 贡献者加入CI触发白名单",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1440",
+      "number": 1449,
+      "title": "feat: 新增 Ascend 950 GLM-5.3-Flash RecoverSSM 融合 Verify 算子",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1449",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-30T03:55:47Z",
-      "createdAt": "2026-11-30T03:54:21Z",
-      "headRef": "ci/npu-trigger-ww-blue",
+      "updatedAt": "2026-11-30T17:09:49Z",
+      "createdAt": "2026-11-30T17:09:49Z",
+      "headRef": "feat/glm-recoverssm-verify-a5",
+      "labels": []
+    },
+    {
+      "number": 1448,
+      "title": "feat(dfx): 统一算子错误上报（结构化 EZ + 外部参数视角）",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1448",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-11-30T12:58:01Z",
+      "createdAt": "2026-11-30T12:24:41Z",
+      "headRef": "dfx/unify-without-report",
+      "labels": []
+    },
+    {
+      "number": 1446,
+      "title": "feat(chunk_fwd_h): add opt-in A2/A3 two-segment KDA path",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1446",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-11-30T11:05:58Z",
+      "createdAt": "2026-11-30T11:05:58Z",
+      "headRef": "chunk-fwd-h/intra-card-cp-674",
+      "labels": []
+    },
+    {
+      "number": 1442,
+      "title": "perf(gdn): 优化 chunk32 分核并修正前向缩放",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1442",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-11-30T14:34:12Z",
+      "createdAt": "2026-11-30T06:44:18Z",
+      "headRef": "refactor/chunk32-main-pr",
+      "labels": []
+    },
+    {
+      "number": 1441,
+      "title": "feat: export Aqk and Akk from chunk32 fused KDA",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1441",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-11-30T15:55:37Z",
+      "createdAt": "2026-11-30T06:02:25Z",
+      "headRef": "feat/chunk32-aqk-akk",
       "labels": []
     },
     {
@@ -23,7 +71,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-30T03:03:57Z",
+      "updatedAt": "2026-11-30T07:16:51Z",
       "createdAt": "2026-11-30T03:03:49Z",
       "headRef": "doc",
       "labels": []
@@ -38,18 +86,6 @@
       "updatedAt": "2026-11-30T03:09:39Z",
       "createdAt": "2026-11-29T16:46:22Z",
       "headRef": "feat/chunk-kda-bwd-fused-l0",
-      "labels": []
-    },
-    {
-      "number": 1437,
-      "title": "feat: 增加 GDN 反向融合算子调用示例（use_composite_core 统一前后向）",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1437",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-30T03:35:14Z",
-      "createdAt": "2026-11-29T14:18:36Z",
-      "headRef": "add-gdn-bwd-fused-example",
       "labels": []
     },
     {
@@ -83,7 +119,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-28T12:29:23Z",
+      "updatedAt": "2026-11-30T10:46:02Z",
       "createdAt": "2026-11-28T02:32:56Z",
       "headRef": "test/atk-smoke-gdn-cp-20261128",
       "labels": []
@@ -110,18 +146,6 @@
       "updatedAt": "2026-11-27T12:49:56Z",
       "createdAt": "2026-11-27T12:49:46Z",
       "headRef": "conv1d/v26.11.0-stride-pair-t4",
-      "labels": []
-    },
-    {
-      "number": 1426,
-      "title": "fix(chunk_fwd_h): 移植 #1307 至 v26.11.0——fp32 state 直传/varlen 游标/gatedEngine 守卫（不含 #1315 布局）",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1426",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-27T09:25:54Z",
-      "createdAt": "2026-11-27T07:54:49Z",
-      "headRef": "port/1307-v26.11.0",
       "labels": []
     },
     {
@@ -155,7 +179,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-30T03:55:04Z",
+      "updatedAt": "2026-11-30T13:28:09Z",
       "createdAt": "2026-11-26T09:25:01Z",
       "headRef": "test/atk-passing-smoke-20261126",
       "labels": []
@@ -227,7 +251,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-28T10:25:10Z",
+      "updatedAt": "2026-11-30T15:07:04Z",
       "createdAt": "2026-11-25T09:22:52Z",
       "headRef": "a6_finalize",
       "labels": []
@@ -341,18 +365,6 @@
       "labels": []
     },
     {
-      "number": 1383,
-      "title": "fix(dfx): Batch 1-3 —— tiling 静默失败补结构化上报 + 负向用例",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1383",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-30T01:58:14Z",
-      "createdAt": "2026-11-24T07:11:28Z",
-      "headRef": "fix/dfx-silent-returns-batch1-3",
-      "labels": []
-    },
-    {
       "number": 1380,
       "title": "perf: 使用核内游标优化 KDA 变长 chunk 寻址",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1380",
@@ -389,21 +401,6 @@
       "labels": []
     },
     {
-      "number": 1367,
-      "title": "feat(dfx): 统一 OP_LOGE_WITHOUT_REPORT 打印格式",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1367",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-30T03:35:42Z",
-      "createdAt": "2026-11-23T08:57:03Z",
-      "headRef": "dfx/unify-without-report",
-      "labels": [
-        "DFX",
-        "main"
-      ]
-    },
-    {
       "number": 1348,
       "title": "[WIP][暂不合入] feat:chunk_kda_fwd 支持 QKV 尾轴非连续输入（BSND/BNSD）",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1348",
@@ -417,18 +414,6 @@
         "enhancement",
         "op:chunk_kda_fwd"
       ]
-    },
-    {
-      "number": 1343,
-      "title": "perf(kda): remove dense layout transposes",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1343",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-27T02:45:25Z",
-      "createdAt": "2026-11-20T15:49:52Z",
-      "headRef": "fix/chunk32-dense-transpose",
-      "labels": []
     },
     {
       "number": 1341,
@@ -500,18 +485,6 @@
       "updatedAt": "2026-11-19T14:23:13Z",
       "createdAt": "2026-11-19T14:23:03Z",
       "headRef": "codex/gdn-recoverssm-verify-aclnn-exclude",
-      "labels": []
-    },
-    {
-      "number": 1332,
-      "title": "feat(kda): support B=1 BNSD varlen in chunk32",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1332",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-25T16:54:27Z",
-      "createdAt": "2026-11-19T14:11:17Z",
-      "headRef": "feat/chunk32-bnsd-varlen",
       "labels": []
     },
     {
@@ -767,25 +740,13 @@
       "labels": []
     },
     {
-      "number": 1209,
-      "title": "test(kda): merge chunk32 accuracy cases into parent suite",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1209",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-24T02:32:16Z",
-      "createdAt": "2026-11-13T08:26:51Z",
-      "headRef": "test/merge-chunk32-accuracy",
-      "labels": []
-    },
-    {
       "number": 1203,
       "title": "style(kda): clean up chunk32 fused kernel headers",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1203",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-28T08:14:39Z",
+      "updatedAt": "2026-11-30T07:27:25Z",
       "createdAt": "2026-11-13T03:35:18Z",
       "headRef": "clean-code/chunk-kda-fwd-fused-arch35",
       "labels": []
@@ -3059,6 +3020,42 @@
       "labels": []
     },
     {
+      "number": 1445,
+      "title": "fix(ci): 固定冒烟输入并持久缓存整算子通过结果",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1445",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T13:02:55Z",
+      "updatedAt": "2026-11-30T13:02:55Z",
+      "createdAt": "2026-11-30T10:03:30Z",
+      "headRef": "ci/atk-operator-checkpoints-20261130",
+      "labels": []
+    },
+    {
+      "number": 1440,
+      "title": "ci: 将 贡献者加入CI触发白名单",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1440",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T06:41:04Z",
+      "updatedAt": "2026-11-30T06:41:05Z",
+      "createdAt": "2026-11-30T03:54:21Z",
+      "headRef": "ci/npu-trigger-ww-blue",
+      "labels": []
+    },
+    {
+      "number": 1437,
+      "title": "feat: 增加 GDN 反向融合算子调用示例（use_composite_core 统一前后向）",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1437",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T11:27:47Z",
+      "updatedAt": "2026-11-30T12:35:43Z",
+      "createdAt": "2026-11-29T14:18:36Z",
+      "headRef": "add-gdn-bwd-fused-example",
+      "labels": []
+    },
+    {
       "number": 1436,
       "title": "ci: 独立接入 A2/A5 算子 ATK 框架和逐用例结果缓存",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1436",
@@ -3116,6 +3113,18 @@
       "updatedAt": "2026-11-27T09:35:54Z",
       "createdAt": "2026-11-27T09:05:49Z",
       "headRef": "fix/v2610-ci-contract",
+      "labels": []
+    },
+    {
+      "number": 1426,
+      "title": "fix(chunk_fwd_h): 移植 #1307 至 v26.11.0——fp32 state 直传/varlen 游标/gatedEngine 守卫（不含 #1315 布局）",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1426",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T11:22:07Z",
+      "updatedAt": "2026-11-30T11:22:07Z",
+      "createdAt": "2026-11-27T07:54:49Z",
+      "headRef": "port/1307-v26.11.0",
       "labels": []
     },
     {
@@ -3443,6 +3452,18 @@
       "labels": []
     },
     {
+      "number": 1343,
+      "title": "perf(kda): remove dense layout transposes",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1343",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T11:54:52Z",
+      "updatedAt": "2026-11-30T11:54:52Z",
+      "createdAt": "2026-11-20T15:49:52Z",
+      "headRef": "fix/chunk32-dense-transpose",
+      "labels": []
+    },
+    {
       "number": 1340,
       "title": "docs: 修正 GDN 反向大融合 README",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1340",
@@ -3452,6 +3473,18 @@
       "updatedAt": "2026-11-23T09:29:17Z",
       "createdAt": "2026-11-20T08:32:34Z",
       "headRef": "docs/gdn-bwd-readme-661-20261120",
+      "labels": []
+    },
+    {
+      "number": 1332,
+      "title": "feat(kda): support B=1 BNSD varlen in chunk32",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1332",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T11:52:39Z",
+      "updatedAt": "2026-11-30T11:52:39Z",
+      "createdAt": "2026-11-19T14:11:17Z",
+      "headRef": "feat/chunk32-bnsd-varlen",
       "labels": []
     },
     {
@@ -3992,6 +4025,18 @@
       "updatedAt": "2026-11-13T09:23:22Z",
       "createdAt": "2026-11-13T09:02:01Z",
       "headRef": "add_refine",
+      "labels": []
+    },
+    {
+      "number": 1209,
+      "title": "test(kda): merge chunk32 accuracy cases into parent suite",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1209",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T13:55:58Z",
+      "updatedAt": "2026-11-30T14:19:16Z",
+      "createdAt": "2026-11-13T08:26:51Z",
+      "headRef": "test/merge-chunk32-accuracy",
       "labels": []
     },
     {
