@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-11-29T22:41:18+08:00",
+  "generatedAt": "2026-11-30T12:52:35+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 880,
+  "total": 883,
   "items": [
+    {
+      "number": 1440,
+      "title": "ci: 将 贡献者加入CI触发白名单",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1440",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-11-30T03:55:47Z",
+      "createdAt": "2026-11-30T03:54:21Z",
+      "headRef": "ci/npu-trigger-ww-blue",
+      "labels": []
+    },
+    {
+      "number": 1439,
+      "title": "doc:算子文档规范更新",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1439",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-11-30T03:03:57Z",
+      "createdAt": "2026-11-30T03:03:49Z",
+      "headRef": "doc",
+      "labels": []
+    },
+    {
+      "number": 1438,
+      "title": "feat: add restricted chunk32 fused KDA backward V2 route",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1438",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-11-30T03:09:39Z",
+      "createdAt": "2026-11-29T16:46:22Z",
+      "headRef": "feat/chunk-kda-bwd-fused-l0",
+      "labels": []
+    },
     {
       "number": 1437,
       "title": "feat: 增加 GDN 反向融合算子调用示例（use_composite_core 统一前后向）",
@@ -11,45 +47,9 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-29T14:38:34Z",
+      "updatedAt": "2026-11-30T03:35:14Z",
       "createdAt": "2026-11-29T14:18:36Z",
       "headRef": "add-gdn-bwd-fused-example",
-      "labels": []
-    },
-    {
-      "number": 1436,
-      "title": "ci: 独立接入 A2/A5 算子 ATK 框架和逐用例结果缓存",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1436",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-28T12:59:55Z",
-      "createdAt": "2026-11-28T12:28:40Z",
-      "headRef": "ci/atk-smoke-framework-cache-20261128",
-      "labels": []
-    },
-    {
-      "number": 1435,
-      "title": "fix(gdn): distribute packed NTD chunk32 sequences across cores",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1435",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-29T08:11:56Z",
-      "createdAt": "2026-11-28T11:35:44Z",
-      "headRef": "fix/chunk32-ntd-scheduling-main",
-      "labels": []
-    },
-    {
-      "number": 1434,
-      "title": "fix(gdn): distribute packed NTD chunk32 sequences across cores",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1434",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-29T08:11:56Z",
-      "createdAt": "2026-11-28T11:35:14Z",
-      "headRef": "fix/chunk32-ntd-scheduling-v26.10.0",
       "labels": []
     },
     {
@@ -59,7 +59,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-28T11:05:40Z",
+      "updatedAt": "2026-11-30T04:17:22Z",
       "createdAt": "2026-11-28T11:05:30Z",
       "headRef": "woey/a6-finalize-three-slot",
       "labels": []
@@ -71,7 +71,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-28T12:29:25Z",
+      "updatedAt": "2026-11-30T02:47:19Z",
       "createdAt": "2026-11-28T02:32:58Z",
       "headRef": "test/atk-smoke-kda-20261128",
       "labels": []
@@ -101,18 +101,6 @@
       "labels": []
     },
     {
-      "number": 1429,
-      "title": "保留 wheel 依赖下限，安装时选择 CPU 版 torch",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1429",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-28T02:10:05Z",
-      "createdAt": "2026-11-28T01:58:11Z",
-      "headRef": "fix/cpu-torch-main-20261128",
-      "labels": []
-    },
-    {
       "number": 1428,
       "title": "Conv1d/v26.11.0 stride pair t4",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1428",
@@ -134,18 +122,6 @@
       "updatedAt": "2026-11-27T09:25:54Z",
       "createdAt": "2026-11-27T07:54:49Z",
       "headRef": "port/1307-v26.11.0",
-      "labels": []
-    },
-    {
-      "number": 1425,
-      "title": "feat: 支持正式与实验 wheel 独立安装并在同一进程调用",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1425",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-28T12:53:54Z",
-      "createdAt": "2026-11-27T07:38:39Z",
-      "headRef": "feature/experimental-wheel-coexist",
       "labels": []
     },
     {
@@ -179,7 +155,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-28T12:29:21Z",
+      "updatedAt": "2026-11-30T03:55:04Z",
       "createdAt": "2026-11-26T09:25:01Z",
       "headRef": "test/atk-passing-smoke-20261126",
       "labels": []
@@ -335,7 +311,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-25T11:08:47Z",
+      "updatedAt": "2026-11-30T02:52:00Z",
       "createdAt": "2026-11-25T02:56:30Z",
       "headRef": "perf/chunk32-state-io",
       "labels": []
@@ -350,18 +326,6 @@
       "updatedAt": "2026-11-24T22:55:38Z",
       "createdAt": "2026-11-24T22:55:26Z",
       "headRef": "feat/gdn-a6-main-v2",
-      "labels": []
-    },
-    {
-      "number": 1388,
-      "title": "feat(kda): 新增KDA bwd Finalize 算子的 A6 实现",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1388",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-28T12:19:48Z",
-      "createdAt": "2026-11-24T12:42:49Z",
-      "headRef": "A6_recompute",
       "labels": []
     },
     {
@@ -383,7 +347,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-26T09:39:01Z",
+      "updatedAt": "2026-11-30T01:58:14Z",
       "createdAt": "2026-11-24T07:11:28Z",
       "headRef": "fix/dfx-silent-returns-batch1-3",
       "labels": []
@@ -431,7 +395,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-28T07:32:20Z",
+      "updatedAt": "2026-11-30T03:35:42Z",
       "createdAt": "2026-11-23T08:57:03Z",
       "headRef": "dfx/unify-without-report",
       "labels": [
@@ -3095,6 +3059,54 @@
       "labels": []
     },
     {
+      "number": 1436,
+      "title": "ci: 独立接入 A2/A5 算子 ATK 框架和逐用例结果缓存",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1436",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T03:50:57Z",
+      "updatedAt": "2026-11-30T03:50:57Z",
+      "createdAt": "2026-11-28T12:28:40Z",
+      "headRef": "ci/atk-smoke-framework-cache-20261128",
+      "labels": []
+    },
+    {
+      "number": 1435,
+      "title": "fix(gdn): distribute packed NTD chunk32 sequences across cores",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1435",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T03:47:27Z",
+      "updatedAt": "2026-11-30T03:47:27Z",
+      "createdAt": "2026-11-28T11:35:44Z",
+      "headRef": "fix/chunk32-ntd-scheduling-main",
+      "labels": []
+    },
+    {
+      "number": 1434,
+      "title": "fix(gdn): distribute packed NTD chunk32 sequences across cores",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1434",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T03:47:49Z",
+      "updatedAt": "2026-11-30T03:47:49Z",
+      "createdAt": "2026-11-28T11:35:14Z",
+      "headRef": "fix/chunk32-ntd-scheduling-v26.10.0",
+      "labels": []
+    },
+    {
+      "number": 1429,
+      "title": "A2 CI 镜像显式安装 CPU 版 torch",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1429",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T02:26:14Z",
+      "updatedAt": "2026-11-30T02:26:15Z",
+      "createdAt": "2026-11-28T01:58:11Z",
+      "headRef": "fix/cpu-torch-main-20261128",
+      "labels": []
+    },
+    {
       "number": 1427,
       "title": "fix(ci): 补齐 v26.10.0 Stable coverage 失败用例的阶段预期",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1427",
@@ -3104,6 +3116,18 @@
       "updatedAt": "2026-11-27T09:35:54Z",
       "createdAt": "2026-11-27T09:05:49Z",
       "headRef": "fix/v2610-ci-contract",
+      "labels": []
+    },
+    {
+      "number": 1425,
+      "title": "feat: 支持正式与实验 wheel 独立安装并在同一进程调用",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1425",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T01:26:31Z",
+      "updatedAt": "2026-11-30T01:26:31Z",
+      "createdAt": "2026-11-27T07:38:39Z",
+      "headRef": "feature/experimental-wheel-coexist",
       "labels": []
     },
     {
@@ -3224,6 +3248,18 @@
       "updatedAt": "2026-11-26T12:58:40Z",
       "createdAt": "2026-11-24T13:21:09Z",
       "headRef": "fwd_doc",
+      "labels": []
+    },
+    {
+      "number": 1388,
+      "title": "feat(kda): 新增KDA bwd Finalize 算子的 A6 实现",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1388",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-30T01:33:56Z",
+      "updatedAt": "2026-11-30T01:33:56Z",
+      "createdAt": "2026-11-24T12:42:49Z",
+      "headRef": "A6_recompute",
       "labels": []
     },
     {
