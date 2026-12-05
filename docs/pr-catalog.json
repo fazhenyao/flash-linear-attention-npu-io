@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-04T19:53:40+08:00",
+  "generatedAt": "2026-12-05T12:58:37+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 912,
+  "total": 915,
   "items": [
+    {
+      "number": 1517,
+      "title": "ci: 按变更选择算子 ATK 用例并缓存逐例 CPU 双标杆",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1517",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-05T04:36:12Z",
+      "createdAt": "2026-12-05T02:20:48Z",
+      "headRef": "ci/atk-cpu-reference-20261205",
+      "labels": []
+    },
+    {
+      "number": 1516,
+      "title": "perf(gdn): causal_conv1d_bwd 均衡 960 的 chunk×i_d 切分",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1516",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-05T02:12:31Z",
+      "createdAt": "2026-12-05T01:50:08Z",
+      "headRef": "perf/causal-conv1d-bwd-a6-balanced-split",
+      "labels": []
+    },
+    {
+      "number": 1515,
+      "title": "feat(kda): 新增 Kimi MegaKDA A2/A3 与 A5 优化实现",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1515",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-05T01:13:49Z",
+      "createdAt": "2026-12-05T01:13:49Z",
+      "headRef": "codex/kimi-megakda-a2a3-a5-perf",
+      "labels": []
+    },
     {
       "number": 1513,
       "title": "feat: fuse GLM KDA verification after PD input projection on A2/A3",
@@ -35,7 +71,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-04T09:13:59Z",
+      "updatedAt": "2026-12-05T03:23:40Z",
       "createdAt": "2026-12-04T07:45:01Z",
       "headRef": "fix/rgdr-arch22-state-index-guards",
       "labels": []
@@ -263,7 +299,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-30T07:16:51Z",
+      "updatedAt": "2026-12-04T14:10:36Z",
       "createdAt": "2026-11-30T03:03:49Z",
       "headRef": "doc",
       "labels": []
@@ -287,7 +323,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-04T10:39:08Z",
+      "updatedAt": "2026-12-05T02:23:08Z",
       "createdAt": "2026-11-28T02:32:58Z",
       "headRef": "test/atk-smoke-kda-20261128",
       "labels": []
@@ -299,7 +335,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-04T07:24:25Z",
+      "updatedAt": "2026-12-05T02:23:11Z",
       "createdAt": "2026-11-28T02:32:56Z",
       "headRef": "test/atk-smoke-gdn-cp-20261128",
       "labels": []
@@ -383,7 +419,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-26T01:33:04Z",
+      "updatedAt": "2026-12-04T18:10:57Z",
       "createdAt": "2026-11-26T01:33:03Z",
       "headRef": "feat/kda-prefill-checkpoint-export",
       "labels": []
@@ -662,7 +698,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-26T08:19:13Z",
+      "updatedAt": "2026-12-04T18:10:36Z",
       "createdAt": "2026-11-18T19:28:59Z",
       "headRef": "codex/gdn-recoverssm-verify",
       "labels": []
@@ -830,7 +866,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-14T07:37:43Z",
+      "updatedAt": "2026-12-04T16:06:19Z",
       "createdAt": "2026-11-14T07:37:42Z",
       "headRef": "fix/ci-artifact-transfer-retries",
       "labels": []
