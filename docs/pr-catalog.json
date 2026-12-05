@@ -1,9 +1,57 @@
 {
-  "generatedAt": "2026-12-05T12:58:37+08:00",
+  "generatedAt": "2026-12-05T22:50:00+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 915,
+  "total": 919,
   "items": [
+    {
+      "number": 1522,
+      "title": "docs(gdn): 对齐 Prepare GVA 1～16 的文档说明",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1522",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-05T10:50:08Z",
+      "createdAt": "2026-12-05T10:50:06Z",
+      "headRef": "docs/prepare-gva-ratio-1-16",
+      "labels": []
+    },
+    {
+      "number": 1521,
+      "title": "docs(gdn): 补充 A2/A3 正向融合 GVA 1～16 规格",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1521",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-05T12:11:45Z",
+      "createdAt": "2026-12-05T10:43:28Z",
+      "headRef": "docs/gdn-fwd-a2-a3-gva-range-1205",
+      "labels": []
+    },
+    {
+      "number": 1519,
+      "title": "docs: clarify non-contiguous output support for GDN/KDA ops",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1519",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-05T13:47:59Z",
+      "createdAt": "2026-12-05T08:03:36Z",
+      "headRef": "fix/aclnn-out-noncontig-doc",
+      "labels": []
+    },
+    {
+      "number": 1518,
+      "title": "fix(recurrent_kda): 仅注册合法的数据类型组合",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1518",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-05T08:57:01Z",
+      "createdAt": "2026-12-05T07:40:58Z",
+      "headRef": "woey/recurrent-kda-def-valid-dtypes",
+      "labels": []
+    },
     {
       "number": 1517,
       "title": "ci: 按变更选择算子 ATK 用例并缓存逐例 CPU 双标杆",
@@ -11,7 +59,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-05T04:36:12Z",
+      "updatedAt": "2026-12-05T11:06:56Z",
       "createdAt": "2026-12-05T02:20:48Z",
       "headRef": "ci/atk-cpu-reference-20261205",
       "labels": []
@@ -371,7 +419,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-27T07:08:10Z",
+      "updatedAt": "2026-12-05T14:10:58Z",
       "createdAt": "2026-11-27T07:07:53Z",
       "headRef": "main",
       "labels": []
@@ -491,7 +539,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-03T14:04:39Z",
+      "updatedAt": "2026-12-05T08:47:00Z",
       "createdAt": "2026-11-25T03:33:38Z",
       "headRef": "feat/vdn-forward-910b",
       "labels": []
@@ -650,7 +698,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-19T14:23:13Z",
+      "updatedAt": "2026-12-05T14:10:35Z",
       "createdAt": "2026-11-19T14:23:03Z",
       "headRef": "codex/gdn-recoverssm-verify-aclnn-exclude",
       "labels": []
@@ -857,18 +905,6 @@
       "updatedAt": "2026-11-16T01:07:03Z",
       "createdAt": "2026-11-14T14:07:39Z",
       "headRef": "codex/backport-pr1224-v26.10.0",
-      "labels": []
-    },
-    {
-      "number": 1226,
-      "title": "fix(ci): 为结果 artifact 上传与下载增加有限重试",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1226",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-04T16:06:19Z",
-      "createdAt": "2026-11-14T07:37:42Z",
-      "headRef": "fix/ci-artifact-transfer-retries",
       "labels": []
     },
     {
@@ -4217,6 +4253,18 @@
       "updatedAt": "2026-11-14T15:23:16Z",
       "createdAt": "2026-11-14T11:37:09Z",
       "headRef": "fix-recurrentkda",
+      "labels": []
+    },
+    {
+      "number": 1226,
+      "title": "fix(ci): 为结果 artifact 上传与下载增加有限重试",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1226",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-05T06:15:47Z",
+      "updatedAt": "2026-12-05T06:15:47Z",
+      "createdAt": "2026-11-14T07:37:42Z",
+      "headRef": "fix/ci-artifact-transfer-retries",
       "labels": []
     },
     {
