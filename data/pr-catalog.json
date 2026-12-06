@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-06T12:39:18+08:00",
+  "generatedAt": "2026-12-06T22:49:06+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 919,
+  "total": 918,
   "items": [
     {
       "number": 1522,
@@ -347,7 +347,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-04T09:35:45Z",
+      "updatedAt": "2026-12-06T09:58:26Z",
       "createdAt": "2026-11-29T16:46:22Z",
       "headRef": "feat/chunk-kda-bwd-fused-l0",
       "labels": []
@@ -359,7 +359,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-05T02:23:08Z",
+      "updatedAt": "2026-12-06T12:17:55Z",
       "createdAt": "2026-11-28T02:32:58Z",
       "headRef": "test/atk-smoke-kda-20261128",
       "labels": []
@@ -629,18 +629,6 @@
       "updatedAt": "2026-11-24T10:20:42Z",
       "createdAt": "2026-11-20T14:21:21Z",
       "headRef": "feat/private-abi-delivery",
-      "labels": []
-    },
-    {
-      "number": 1339,
-      "title": "fix(kda): serialize chunk32 L1 to UB writes",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1339",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-25T10:36:18Z",
-      "createdAt": "2026-11-20T05:00:40Z",
-      "headRef": "fix/chunk32-l1-ub-waw",
       "labels": []
     },
     {
