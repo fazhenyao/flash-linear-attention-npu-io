@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:50:00+08:00",
+  "generatedAt": "2026-12-06T12:39:18+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
   "total": 919,
@@ -50,18 +50,6 @@
       "updatedAt": "2026-12-05T08:57:01Z",
       "createdAt": "2026-12-05T07:40:58Z",
       "headRef": "woey/recurrent-kda-def-valid-dtypes",
-      "labels": []
-    },
-    {
-      "number": 1517,
-      "title": "ci: 按变更选择算子 ATK 用例并缓存逐例 CPU 双标杆",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1517",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-05T11:06:56Z",
-      "createdAt": "2026-12-05T02:20:48Z",
-      "headRef": "ci/atk-cpu-reference-20261205",
       "labels": []
     },
     {
@@ -710,7 +698,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-20T09:38:57Z",
+      "updatedAt": "2026-12-05T16:13:15Z",
       "createdAt": "2026-11-19T13:24:16Z",
       "headRef": "feat/grouped-causal-conv-training",
       "labels": []
@@ -854,7 +842,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-17T03:46:55Z",
+      "updatedAt": "2026-12-05T20:13:47Z",
       "createdAt": "2026-11-16T15:52:44Z",
       "headRef": "fix/ci-dependency-revision-v26.11.0-20261116",
       "labels": []
@@ -1046,7 +1034,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-14T14:43:53Z",
+      "updatedAt": "2026-12-06T02:18:27Z",
       "createdAt": "2026-11-11T13:39:23Z",
       "headRef": "codex/chunk-kda-fwd-finalize-gva",
       "labels": []
@@ -3209,6 +3197,18 @@
       "updatedAt": "2026-06-30T20:39:09Z",
       "createdAt": "2026-06-03T07:10:32Z",
       "headRef": "github-cherry-zhang-e-old-dqkwg",
+      "labels": []
+    },
+    {
+      "number": 1517,
+      "title": "ci: 按变更选择算子 ATK 用例并缓存逐例 CPU 双标杆",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1517",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-06T04:34:22Z",
+      "updatedAt": "2026-12-06T04:34:22Z",
+      "createdAt": "2026-12-05T02:20:48Z",
+      "headRef": "ci/atk-cpu-reference-20261205",
       "labels": []
     },
     {
