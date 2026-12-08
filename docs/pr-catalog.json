@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-08T01:45:18+08:00",
+  "generatedAt": "2026-12-08T16:52:54+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 931,
+  "total": 935,
   "items": [
+    {
+      "number": 1544,
+      "title": "feat(gdn): 支持 C64 Chunk 核内 beta sigmoid",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1544",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-08T07:49:22Z",
+      "createdAt": "2026-12-08T07:49:20Z",
+      "headRef": "feat/gdn-c64-beta-sigmoid",
+      "labels": []
+    },
+    {
+      "number": 1541,
+      "title": "perf(kda): MegaRecurrentKda tile/workspace cap 288->304 + weight L2 bypass (stacked on #1515)",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1541",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-08T03:30:13Z",
+      "createdAt": "2026-12-08T03:30:13Z",
+      "headRef": "mfu/kda-tile304-ws-r5",
+      "labels": []
+    },
+    {
+      "number": 1540,
+      "title": "Gdn2 forward ",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1540",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-08T02:10:18Z",
+      "createdAt": "2026-12-08T02:10:16Z",
+      "headRef": "gdn2-forward-a3-opt",
+      "labels": []
+    },
     {
       "number": 1539,
       "title": "feat: prototype KDA direct launch and specify KDA/GDN interfaces",
@@ -71,7 +107,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-07T10:44:36Z",
+      "updatedAt": "2026-12-08T07:53:23Z",
       "createdAt": "2026-12-07T07:41:38Z",
       "headRef": "gdn_fwd_chunk_64_dev",
       "labels": []
@@ -95,7 +131,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-07T12:56:20Z",
+      "updatedAt": "2026-12-08T08:52:27Z",
       "createdAt": "2026-12-07T07:25:24Z",
       "headRef": "fix/issue-819-solve-tri-fixed-layout",
       "labels": []
@@ -107,7 +143,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-07T07:49:23Z",
+      "updatedAt": "2026-12-08T06:12:23Z",
       "createdAt": "2026-12-07T06:28:57Z",
       "headRef": "perf/arch92-hoist-gref-load",
       "labels": []
@@ -131,21 +167,9 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-07T03:58:30Z",
+      "updatedAt": "2026-12-08T08:42:12Z",
       "createdAt": "2026-12-07T02:50:02Z",
       "headRef": "backport/chunk32-pr1209-1332-1343-1203-v26.11.0",
-      "labels": []
-    },
-    {
-      "number": 1527,
-      "title": "ci: 在算子 ATK 后按变更运行 KDA/GDN 模型用例并缓存 CPU 标杆",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1527",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-07T15:35:18Z",
-      "createdAt": "2026-12-07T01:55:43Z",
-      "headRef": "ci/affected-model-cases-20261207",
       "labels": []
     },
     {
@@ -265,7 +289,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-07T08:49:12Z",
+      "updatedAt": "2026-12-08T01:25:35Z",
       "createdAt": "2026-12-04T08:29:22Z",
       "headRef": "feat/gdn-c64-l2norm",
       "labels": []
@@ -337,7 +361,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-03T06:17:09Z",
+      "updatedAt": "2026-12-08T03:25:12Z",
       "createdAt": "2026-12-03T06:17:09Z",
       "headRef": "feat/chunk-fwd-h-checkpoint",
       "labels": []
@@ -493,7 +517,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-05T02:23:11Z",
+      "updatedAt": "2026-12-08T08:39:53Z",
       "createdAt": "2026-11-28T02:32:56Z",
       "headRef": "test/atk-smoke-gdn-cp-20261128",
       "labels": []
@@ -3286,6 +3310,18 @@
       "labels": []
     },
     {
+      "number": 1527,
+      "title": "ci: 在算子 ATK 后按变更运行 KDA/GDN 模型用例并缓存 CPU 标杆",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1527",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-08T01:18:18Z",
+      "updatedAt": "2026-12-08T01:18:18Z",
+      "createdAt": "2026-12-07T01:55:43Z",
+      "headRef": "ci/affected-model-cases-20261207",
+      "labels": []
+    },
+    {
       "number": 1522,
       "title": "docs(gdn): 对齐 Prepare GVA 1～16 的文档说明",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1522",
@@ -4339,6 +4375,18 @@
       "updatedAt": "2026-11-15T15:05:21Z",
       "createdAt": "2026-11-15T09:47:25Z",
       "headRef": "codex/a6-vec-mainline-20261114",
+      "labels": []
+    },
+    {
+      "number": 1234,
+      "title": "feat(build): 接入 A6 ascend960dt 平台构建支持",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1234",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-11-15T15:04:48Z",
+      "updatedAt": "2026-11-15T15:04:48Z",
+      "createdAt": "2026-11-15T08:20:33Z",
+      "headRef": "codex/a6-platform-mainline-20261114",
       "labels": []
     },
     {
