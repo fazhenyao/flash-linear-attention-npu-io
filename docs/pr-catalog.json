@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-12T20:46:55+08:00",
+  "generatedAt": "2026-12-13T18:36:37+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 966,
+  "total": 967,
   "items": [
+    {
+      "number": 1606,
+      "title": "chore: 为 ACLNN C++ 路径增加两位 Code Owner",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1606",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-12T15:05:58Z",
+      "createdAt": "2026-12-12T15:05:56Z",
+      "headRef": "chore/aclnn-cpp-codeowners",
+      "labels": []
+    },
     {
       "number": 1605,
       "title": "test(gdn): add A5 chunk_fwd_h CP planner coverage",
@@ -222,12 +234,12 @@
     },
     {
       "number": 1579,
-      "title": "test(atk): 接入 A5 GDN fwd 与 PR53 KDA fused 冒烟",
+      "title": "test(atk): 补齐 GDN、KDA 和卷积冒烟场景并修复 KDA FP64 标杆",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1579",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-11T07:36:07Z",
+      "updatedAt": "2026-12-13T04:24:32Z",
       "createdAt": "2026-12-09T08:49:44Z",
       "headRef": "zzy1205/atk-smoke-scope-20261209",
       "labels": []
@@ -397,7 +409,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-12T02:24:29Z",
+      "updatedAt": "2026-12-13T09:57:49Z",
       "createdAt": "2026-12-07T01:33:46Z",
       "headRef": "feat/kda-recoverssm-commit-compact-fused",
       "labels": []
