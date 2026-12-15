@@ -1,19 +1,91 @@
 {
-  "generatedAt": "2026-12-14T19:20:49+08:00",
+  "generatedAt": "2026-12-16T01:23:11+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 975,
+  "total": 992,
   "items": [
     {
-      "number": 1627,
-      "title": "fix: synchronize KDA Prepare max reductions in v26.11.0",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1627",
+      "number": 1654,
+      "title": "perf(kda): 优化 A6 chunk_kda_bwd_finalize 单 head 窗口与 Stage3/4 向量路径",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1654",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T11:01:14Z",
-      "createdAt": "2026-12-14T11:01:13Z",
-      "headRef": "fix/kda-prepare-pipe-v-1410-v26.11.0",
+      "updatedAt": "2026-12-15T15:01:38Z",
+      "createdAt": "2026-12-15T15:01:36Z",
+      "headRef": "perf/a6-chunk-kda-bwd-finalize",
+      "labels": []
+    },
+    {
+      "number": 1650,
+      "title": "feat(ci): 模型回归支持本地 wheel、镜像核验及 Release 全量 ATK",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1650",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-15T07:22:23Z",
+      "createdAt": "2026-12-15T05:32:22Z",
+      "headRef": "codex/model-regression-local-wheel",
+      "labels": []
+    },
+    {
+      "number": 1644,
+      "title": "perf(gdn): 优化 A6 ChunkFwdO 向量计算并按 K head 分核",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1644",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-15T02:57:37Z",
+      "createdAt": "2026-12-15T02:50:34Z",
+      "headRef": "codex/a6-chunk-fwd-o-perf",
+      "labels": []
+    },
+    {
+      "number": 1640,
+      "title": "perf: 优化 A6 GDN Finalize 四 head 窗口与资源复用",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1640",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-15T01:54:20Z",
+      "createdAt": "2026-12-15T01:54:20Z",
+      "headRef": "woey/a6-finalize-four-head-window",
+      "labels": []
+    },
+    {
+      "number": 1639,
+      "title": "feat: 支持 A2 和 A5 上 chunk_kda_fwd 的 Ascend C 直调",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1639",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-15T15:39:37Z",
+      "createdAt": "2026-12-15T01:36:05Z",
+      "headRef": "tmp/kda-fwd-direct-a2-a5-20261214",
+      "labels": []
+    },
+    {
+      "number": 1631,
+      "title": "fix: 为 A2/A3 GDN 反向 Finalize 的 WY 临时缓冲区复用补充向量同步",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1631",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-15T01:36:07Z",
+      "createdAt": "2026-12-14T14:56:13Z",
+      "headRef": "fix/finalize-wy-ub-war-20261214",
+      "labels": []
+    },
+    {
+      "number": 1629,
+      "title": "feat: add fused GDN2 chunk forward on Ascend A3 and A5",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1629",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-15T03:14:29Z",
+      "createdAt": "2026-12-14T11:41:42Z",
+      "headRef": "gdn2-forward-fused",
       "labels": []
     },
     {
@@ -41,18 +113,6 @@
       "labels": []
     },
     {
-      "number": 1624,
-      "title": "feat: 支持 A6 GDN Intra 的 GVA 5～16",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1624",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-14T09:07:23Z",
-      "createdAt": "2026-12-14T09:07:23Z",
-      "headRef": "woey/a6-gdn-bwd-gva16",
-      "labels": []
-    },
-    {
       "number": 1623,
       "title": "update readme",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1623",
@@ -77,18 +137,6 @@
       "labels": []
     },
     {
-      "number": 1620,
-      "title": "perf(causal_conv1d): optimize RegBase FN/UPDATE and accept non-contiguous x",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1620",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-14T09:25:45Z",
-      "createdAt": "2026-12-14T02:20:17Z",
-      "headRef": "perf/causal_conv1d",
-      "labels": []
-    },
-    {
       "number": 1619,
       "title": "fix: stabilize A5 chunk_kda_bwd_prepare dq_raw precision",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1619",
@@ -107,7 +155,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-13T16:18:07Z",
+      "updatedAt": "2026-12-15T12:33:06Z",
       "createdAt": "2026-12-13T16:18:06Z",
       "headRef": "fix/atk-kda-smoke-prior-state",
       "labels": []
@@ -119,7 +167,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-13T16:08:18Z",
+      "updatedAt": "2026-12-15T12:33:11Z",
       "createdAt": "2026-12-13T16:08:17Z",
       "headRef": "fix/atk-kda-gate-domain",
       "labels": []
@@ -170,18 +218,6 @@
       "updatedAt": "2026-12-14T08:33:07Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
-      "labels": []
-    },
-    {
-      "number": 1596,
-      "title": "feat(kda): 单独支持 KV=256 的 C64 前向路径",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1596",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-14T10:51:48Z",
-      "createdAt": "2026-12-11T02:29:46Z",
-      "headRef": "codex/kda-kv256-forward",
       "labels": []
     },
     {
@@ -275,7 +311,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-10T09:01:15Z",
+      "updatedAt": "2026-12-15T12:30:57Z",
       "createdAt": "2026-12-10T08:50:28Z",
       "headRef": "fix/recurrent-kda-nonfinite-scale",
       "labels": []
@@ -294,26 +330,14 @@
     },
     {
       "number": 1580,
-      "title": "perf(gdn): 优化 A6 Prepare 和 ChunkFwdO 分核及 FwdO 向量计算",
+      "title": "perf(gdn): 按 chunk 和 V head 均衡分配 A6 Prepare 任务",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1580",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T07:25:31Z",
+      "updatedAt": "2026-12-15T07:26:14Z",
       "createdAt": "2026-12-09T08:59:49Z",
       "headRef": "codex/a6-prepare-head-balance",
-      "labels": []
-    },
-    {
-      "number": 1579,
-      "title": "test(atk): 补齐 GDN、KDA 和卷积冒烟场景并修复 KDA FP64 标杆",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1579",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-14T11:18:06Z",
-      "createdAt": "2026-12-09T08:49:44Z",
-      "headRef": "zzy1205/atk-smoke-scope-20261209",
       "labels": []
     },
     {
@@ -335,7 +359,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T07:31:49Z",
+      "updatedAt": "2026-12-15T02:53:40Z",
       "createdAt": "2026-12-09T02:24:47Z",
       "headRef": "cp-1493-sync",
       "labels": []
@@ -354,12 +378,12 @@
     },
     {
       "number": 1546,
-      "title": "feat: support GDN2 backward on Ascend A3",
+      "title": "feat: support GDN2 backward on Ascend A3 and 950",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1546",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-11T14:03:17Z",
+      "updatedAt": "2026-12-14T12:23:39Z",
       "createdAt": "2026-12-08T10:20:18Z",
       "headRef": "codex/gdn2-bwd-a3-prototype",
       "labels": []
@@ -371,7 +395,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-12T08:34:49Z",
+      "updatedAt": "2026-12-15T09:10:47Z",
       "createdAt": "2026-12-08T03:30:13Z",
       "headRef": "mfu/kda-tile304-ws-r5",
       "labels": []
@@ -413,18 +437,6 @@
       "labels": []
     },
     {
-      "number": 1534,
-      "title": "Gdn fwd chunk 64 dev BH<=core/2",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1534",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-13T11:29:13Z",
-      "createdAt": "2026-12-07T07:41:38Z",
-      "headRef": "gdn_fwd_chunk_64_dev",
-      "labels": []
-    },
-    {
       "number": 1526,
       "title": "feat(experimental): add stateful C32 KDA forward for A2/A3",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1526",
@@ -448,18 +460,6 @@
       "updatedAt": "2026-12-09T04:36:35Z",
       "createdAt": "2026-12-07T01:35:16Z",
       "headRef": "backport/zzy1205-v26.11.0-20261207",
-      "labels": []
-    },
-    {
-      "number": 1524,
-      "title": "feat(kda): 新增 RecoverSSM 状态提交与卷积历史整理融合算子",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1524",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-14T10:10:04Z",
-      "createdAt": "2026-12-07T01:33:46Z",
-      "headRef": "feat/kda-recoverssm-commit-compact-fused",
       "labels": []
     },
     {
@@ -499,18 +499,6 @@
       "labels": []
     },
     {
-      "number": 1509,
-      "title": "fix(gdn): guard arch22 recurrent state indices",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1509",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-05T03:23:40Z",
-      "createdAt": "2026-12-04T07:45:01Z",
-      "headRef": "fix/rgdr-arch22-state-index-guards",
-      "labels": []
-    },
-    {
       "number": 1504,
       "title": "fix(ci): 按构建输入校验并复用 Docker 镜像",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1504",
@@ -541,7 +529,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T01:10:43Z",
+      "updatedAt": "2026-12-14T11:40:35Z",
       "createdAt": "2026-12-03T06:17:09Z",
       "headRef": "feat/chunk-fwd-h-checkpoint",
       "labels": []
@@ -631,18 +619,6 @@
       "labels": []
     },
     {
-      "number": 1442,
-      "title": "perf(gdn): 优化 chunk32 分核并修正前向缩放",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1442",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-01T01:03:57Z",
-      "createdAt": "2026-11-30T06:44:18Z",
-      "headRef": "refactor/chunk32-main-pr",
-      "labels": []
-    },
-    {
       "number": 1441,
       "title": "feat: export Aqk and Akk from chunk32 fused KDA",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1441",
@@ -700,18 +676,6 @@
       "updatedAt": "2026-12-04T00:00:09Z",
       "createdAt": "2026-11-27T12:49:46Z",
       "headRef": "conv1d/v26.11.0-stride-pair-t4",
-      "labels": []
-    },
-    {
-      "number": 1424,
-      "title": "[WIP] merge_fwd_bwd_kernel补充atk双标杆测试用例",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1424",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-05T14:10:58Z",
-      "createdAt": "2026-11-27T07:07:53Z",
-      "headRef": "main",
       "labels": []
     },
     {
@@ -829,7 +793,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T08:38:10Z",
+      "updatedAt": "2026-12-15T07:42:51Z",
       "createdAt": "2026-11-25T03:33:38Z",
       "headRef": "feat/vdn-forward-910b",
       "labels": []
@@ -1007,12 +971,12 @@
     },
     {
       "number": 1324,
-      "title": "feat(kda): add A2/A3 GVA backward recompute and fix A5 accuracy",
+      "title": "feat(kda): add A2/A3 GVA backward recompute",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1324",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T06:55:32Z",
+      "updatedAt": "2026-12-15T07:03:18Z",
       "createdAt": "2026-11-19T06:47:42Z",
       "headRef": "codex/recompute-a2a3-gva-v2",
       "labels": []
@@ -1036,7 +1000,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-03T12:04:39Z",
+      "updatedAt": "2026-12-15T09:07:06Z",
       "createdAt": "2026-11-18T13:43:02Z",
       "headRef": "feat/daily-mirror-publish-20261118",
       "labels": []
@@ -1462,18 +1426,6 @@
       "labels": []
     },
     {
-      "number": 1129,
-      "title": "feat(causal_conv1d): 适配 A6 arch92 并对齐 nullBlockId 语义",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1129",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-15T06:09:03Z",
-      "createdAt": "2026-11-09T07:39:38Z",
-      "headRef": "codex/a6-causal-conv1d",
-      "labels": []
-    },
-    {
       "number": 1128,
       "title": "feat(ci): 支持通过 device-id 指定物理 NPU",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1128",
@@ -1495,18 +1447,6 @@
       "updatedAt": "2026-11-09T03:24:22Z",
       "createdAt": "2026-11-09T03:24:21Z",
       "headRef": "codex/fix-abi-comment-parsing-20261109",
-      "labels": []
-    },
-    {
-      "number": 1120,
-      "title": "adapt causal_conv1d for Ascend960DT and expand test cases",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1120",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-11-11T06:53:22Z",
-      "createdAt": "2026-11-09T03:09:55Z",
-      "headRef": "A6_causal_conv1d",
       "labels": []
     },
     {
@@ -3466,6 +3406,210 @@
       "labels": []
     },
     {
+      "number": 1653,
+      "title": "fix(kda): scale A5 recompute cumsum by 1/ln(2) when gate is off",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1653",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T11:43:25Z",
+      "updatedAt": "2026-12-15T11:43:25Z",
+      "createdAt": "2026-12-15T11:26:20Z",
+      "headRef": "v26.12.0",
+      "labels": []
+    },
+    {
+      "number": 1652,
+      "title": "fix(kda): scale A5 recompute cumsum by 1/ln(2) when gate is off",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1652",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T11:43:15Z",
+      "updatedAt": "2026-12-15T11:43:15Z",
+      "createdAt": "2026-12-15T11:22:14Z",
+      "headRef": "v26.11.0",
+      "labels": []
+    },
+    {
+      "number": 1651,
+      "title": "test: 调整 26.11.0 ATK 用例范围并启用 A5 KDA recompute 守护",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1651",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T11:51:48Z",
+      "updatedAt": "2026-12-15T11:51:48Z",
+      "createdAt": "2026-12-15T09:24:08Z",
+      "headRef": "test/a5-26110-smoke-scope",
+      "labels": []
+    },
+    {
+      "number": 1649,
+      "title": "ci: add operator review for pull requests",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1649",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T08:40:08Z",
+      "updatedAt": "2026-12-15T08:40:09Z",
+      "createdAt": "2026-12-15T04:19:39Z",
+      "headRef": "ci/deepseek-operator-review",
+      "labels": []
+    },
+    {
+      "number": 1647,
+      "title": "Gdn fwd chunk 64 dev",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1647",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T09:33:11Z",
+      "updatedAt": "2026-12-15T09:33:11Z",
+      "createdAt": "2026-12-15T03:09:12Z",
+      "headRef": "gdn_fwd_chunk_64_dev",
+      "labels": []
+    },
+    {
+      "number": 1642,
+      "title": "ci: add new user to NPU CI trigger allowlist",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1642",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T02:38:11Z",
+      "updatedAt": "2026-12-15T02:59:50Z",
+      "createdAt": "2026-12-15T02:13:41Z",
+      "headRef": "ci/add-npu-ci-user",
+      "labels": []
+    },
+    {
+      "number": 1638,
+      "title": "ci: 将 Ensley0304 加入主仓分支创建白名单",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1638",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T01:25:18Z",
+      "updatedAt": "2026-12-15T01:50:50Z",
+      "createdAt": "2026-12-15T01:23:02Z",
+      "headRef": "codex/allow-ensley0304-branch-creation",
+      "labels": []
+    },
+    {
+      "number": 1637,
+      "title": "feat(kda): generalize A2/A3 C64 equal-head backward training (P0: KV64/128/256, state, gate-off, FP16)",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1637",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T16:15:00Z",
+      "updatedAt": "2026-12-15T16:15:10Z",
+      "createdAt": "2026-12-14T19:48:37Z",
+      "headRef": "feat/kda-c64-bwd-p0",
+      "labels": []
+    },
+    {
+      "number": 1636,
+      "title": "feat(kda): generalize A2/A3 AscendC recurrent_kda across upstream specs (P0-P2)",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1636",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T15:29:17Z",
+      "updatedAt": "2026-12-15T15:29:22Z",
+      "createdAt": "2026-12-14T18:35:31Z",
+      "headRef": "codex/kda-recurrent-a2a3",
+      "labels": []
+    },
+    {
+      "number": 1635,
+      "title": "fix: 将 v26.11.0 分支的包版本号修正为 26.11.0",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1635",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T01:51:02Z",
+      "updatedAt": "2026-12-15T01:51:02Z",
+      "createdAt": "2026-12-14T17:29:48Z",
+      "headRef": "fix/v26.11.0-package-version",
+      "labels": []
+    },
+    {
+      "number": 1634,
+      "title": "feat(kda): 完善 A2/A3 C64 整体前向的精度、变长序列与缓存处理",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1634",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T17:20:45Z",
+      "updatedAt": "2026-12-15T17:20:45Z",
+      "createdAt": "2026-12-14T16:18:23Z",
+      "headRef": "codex/kda-c64-forward-complete",
+      "labels": []
+    },
+    {
+      "number": 1633,
+      "title": "test(atk): 补充 A2 SolveTri 的 208 条双标杆冒烟用例",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1633",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-14T16:46:38Z",
+      "updatedAt": "2026-12-14T16:46:38Z",
+      "createdAt": "2026-12-14T16:05:08Z",
+      "headRef": "test/solve-tri-a2-dual-benchmark-208",
+      "labels": []
+    },
+    {
+      "number": 1632,
+      "title": "feat(kda): support 60x60, 64x32 and 100x100 in C64 forward",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1632",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-14T15:52:49Z",
+      "updatedAt": "2026-12-14T15:52:50Z",
+      "createdAt": "2026-12-14T14:57:00Z",
+      "headRef": "codex/kda-c64-small-kv-forward",
+      "labels": []
+    },
+    {
+      "number": 1630,
+      "title": "feat(kda): support FP16 gate and beta inputs for C64 forward",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1630",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-14T14:48:29Z",
+      "updatedAt": "2026-12-14T14:48:29Z",
+      "createdAt": "2026-12-14T14:46:27Z",
+      "headRef": "codex/kda-c64-fp16-gate-beta",
+      "labels": []
+    },
+    {
+      "number": 1627,
+      "title": "fix: synchronize KDA Prepare max reductions in v26.11.0",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1627",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-14T13:09:06Z",
+      "updatedAt": "2026-12-14T13:09:06Z",
+      "createdAt": "2026-12-14T11:01:13Z",
+      "headRef": "fix/kda-prepare-pipe-v-1410-v26.11.0",
+      "labels": []
+    },
+    {
+      "number": 1624,
+      "title": "feat: 支持 A6 GDN Intra 的 GVA 5～16",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1624",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T12:18:39Z",
+      "updatedAt": "2026-12-15T12:18:39Z",
+      "createdAt": "2026-12-14T09:07:23Z",
+      "headRef": "woey/a6-gdn-bwd-gva16",
+      "labels": []
+    },
+    {
+      "number": 1620,
+      "title": "perf(causal_conv1d): optimize RegBase FN/UPDATE and accept non-contiguous x",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1620",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T02:59:36Z",
+      "updatedAt": "2026-12-15T02:59:53Z",
+      "createdAt": "2026-12-14T02:20:17Z",
+      "headRef": "perf/causal_conv1d",
+      "labels": []
+    },
+    {
       "number": 1606,
       "title": "chore: 为 6 条 ABI 敏感路径增加两位 Code Owner",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1606",
@@ -3502,6 +3646,18 @@
       "labels": []
     },
     {
+      "number": 1596,
+      "title": "feat(kda): 单独支持 KV=256 的 C64 前向路径",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1596",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-14T12:56:44Z",
+      "updatedAt": "2026-12-14T12:56:44Z",
+      "createdAt": "2026-12-11T02:29:46Z",
+      "headRef": "codex/kda-kv256-forward",
+      "labels": []
+    },
+    {
       "number": 1587,
       "title": "ci: 删除 PR 合入后自动关闭 Issue 的工作流",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1587",
@@ -3535,6 +3691,18 @@
       "updatedAt": "2026-12-10T03:57:39Z",
       "createdAt": "2026-12-10T01:34:16Z",
       "headRef": "ci/pr-model-regression-20261210",
+      "labels": []
+    },
+    {
+      "number": 1579,
+      "title": "test(atk): 补齐 GDN、KDA 和卷积冒烟场景并修复 KDA FP64 标杆",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1579",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-14T15:02:46Z",
+      "updatedAt": "2026-12-14T15:02:46Z",
+      "createdAt": "2026-12-09T08:49:44Z",
+      "headRef": "zzy1205/atk-smoke-scope-20261209",
       "labels": []
     },
     {
@@ -3670,6 +3838,18 @@
       "labels": []
     },
     {
+      "number": 1534,
+      "title": "Gdn fwd chunk 64 dev BH<=core/2",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1534",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T09:32:37Z",
+      "updatedAt": "2026-12-15T09:32:37Z",
+      "createdAt": "2026-12-07T07:41:38Z",
+      "headRef": "gdn_fwd_chunk_64_dev",
+      "labels": []
+    },
+    {
       "number": 1533,
       "title": "fix(solve_tri): reject varlen metadata on dense layouts",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1533",
@@ -3739,6 +3919,18 @@
       "updatedAt": "2026-12-08T01:18:18Z",
       "createdAt": "2026-12-07T01:55:43Z",
       "headRef": "ci/affected-model-cases-20261207",
+      "labels": []
+    },
+    {
+      "number": 1524,
+      "title": "feat(kda): 新增 RecoverSSM 状态提交与卷积历史整理融合算子",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1524",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-14T15:19:21Z",
+      "updatedAt": "2026-12-14T15:19:21Z",
+      "createdAt": "2026-12-07T01:33:46Z",
+      "headRef": "feat/kda-recoverssm-commit-compact-fused",
       "labels": []
     },
     {
@@ -4123,6 +4315,18 @@
       "updatedAt": "2026-11-30T01:26:31Z",
       "createdAt": "2026-11-27T07:38:39Z",
       "headRef": "feature/experimental-wheel-coexist",
+      "labels": []
+    },
+    {
+      "number": 1424,
+      "title": "fix(kda): scale A5 recompute cumsum by 1/ln(2) when gate is off",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1424",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-15T11:42:58Z",
+      "updatedAt": "2026-12-15T11:42:58Z",
+      "createdAt": "2026-11-27T07:07:53Z",
+      "headRef": "main",
       "labels": []
     },
     {
