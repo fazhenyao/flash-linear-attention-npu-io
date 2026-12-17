@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2026-12-17T11:45:44+08:00",
+  "generatedAt": "2026-12-17T20:00:20+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1016,
+  "total": 1019,
   "items": [
+    {
+      "number": 1696,
+      "title": "perf(gdn): 为 A2 chunk_fwd_h 增加时间轴 CP 切分",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1696",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-17T11:55:08Z",
+      "createdAt": "2026-12-17T11:54:03Z",
+      "headRef": "main",
+      "labels": []
+    },
+    {
+      "number": 1688,
+      "title": "feat: 支持 ChunkFwdH、DHU 与 GDN 反向四段式 <<<>>> 直调",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1688",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-17T07:11:10Z",
+      "createdAt": "2026-12-17T07:11:09Z",
+      "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
+      "labels": []
+    },
     {
       "number": 1687,
       "title": "feat(kda): 扩展 A2/A3 上游用例支持并优化 Chunk 前反向性能",
@@ -11,7 +35,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T03:36:50Z",
+      "updatedAt": "2026-12-17T03:57:43Z",
       "createdAt": "2026-12-17T03:04:10Z",
       "headRef": "codex/kda-fla-compat-25cases-20261216",
       "labels": []
@@ -119,7 +143,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T03:27:06Z",
+      "updatedAt": "2026-12-17T04:20:16Z",
       "createdAt": "2026-12-16T07:00:06Z",
       "headRef": "fix/recurrent-kda-nonfinite-scale-v26.12.0",
       "labels": []
@@ -167,7 +191,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T02:27:09Z",
+      "updatedAt": "2026-12-17T08:17:35Z",
       "createdAt": "2026-12-15T15:01:36Z",
       "headRef": "perf/a6-chunk-kda-bwd-finalize",
       "labels": []
@@ -191,7 +215,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T03:10:25Z",
+      "updatedAt": "2026-12-17T09:31:16Z",
       "createdAt": "2026-12-15T02:50:34Z",
       "headRef": "codex/a6-chunk-fwd-o-perf",
       "labels": []
@@ -203,7 +227,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-16T09:26:44Z",
+      "updatedAt": "2026-12-17T09:25:57Z",
       "createdAt": "2026-12-15T01:54:20Z",
       "headRef": "woey/a6-finalize-four-head-window",
       "labels": []
@@ -347,7 +371,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-11T07:32:16Z",
+      "updatedAt": "2026-12-17T07:32:49Z",
       "createdAt": "2026-12-11T07:32:15Z",
       "headRef": "performance_optimization_for_RecurrentGDN",
       "labels": []
@@ -359,7 +383,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T03:08:02Z",
+      "updatedAt": "2026-12-17T07:51:14Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
       "labels": []
@@ -479,7 +503,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-15T07:26:14Z",
+      "updatedAt": "2026-12-17T06:13:32Z",
       "createdAt": "2026-12-09T08:59:49Z",
       "headRef": "codex/a6-prepare-head-balance",
       "labels": []
@@ -3526,6 +3550,18 @@
       "labels": []
     },
     {
+      "number": 1689,
+      "title": "fix(ci): 将 A2 发布 Runner 调度标签迁移到 179.176.3.3",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1689",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-17T08:53:14Z",
+      "updatedAt": "2026-12-17T08:53:14Z",
+      "createdAt": "2026-12-17T08:22:39Z",
+      "headRef": "ci/a2-runner-176-33",
+      "labels": []
+    },
+    {
       "number": 1685,
       "title": "ci: 逐包上传 OBS，优先回归 A2 ARM 和 A5 x86，Daily 调整至北京时间 00:30",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1685",
@@ -3712,7 +3748,7 @@
       "status": "merged",
       "statusText": "已合入",
       "mergedAt": "2026-12-15T08:40:08Z",
-      "updatedAt": "2026-12-15T08:40:09Z",
+      "updatedAt": "2026-12-17T09:51:54Z",
       "createdAt": "2026-12-15T04:19:39Z",
       "headRef": "ci/deepseek-operator-review",
       "labels": []
