@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2026-12-17T20:00:20+08:00",
+  "generatedAt": "2026-12-18T10:59:04+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1019,
+  "total": 1020,
   "items": [
+    {
+      "number": 1698,
+      "title": "fix(ci): 按计划提交补齐缺失的 Git 对象，并对 Daily ATK 精度失败复测一次",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1698",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-18T01:38:14Z",
+      "createdAt": "2026-12-18T01:38:13Z",
+      "headRef": "codex/daily-recover-blobs-retry-atk",
+      "labels": []
+    },
+    {
+      "number": 1697,
+      "title": "perf(causal_conv1d): optimize RegBase pipeline and update window on A6",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1697",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-18T02:17:23Z",
+      "createdAt": "2026-12-18T01:05:27Z",
+      "headRef": "causal_convld_prof_main",
+      "labels": []
+    },
     {
       "number": 1696,
       "title": "perf(gdn): 为 A2 chunk_fwd_h 增加时间轴 CP 切分",
@@ -11,7 +35,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T11:55:08Z",
+      "updatedAt": "2026-12-18T01:50:29Z",
       "createdAt": "2026-12-17T11:54:03Z",
       "headRef": "main",
       "labels": []
@@ -23,21 +47,9 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T07:11:10Z",
+      "updatedAt": "2026-12-17T20:43:34Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
-      "labels": []
-    },
-    {
-      "number": 1687,
-      "title": "feat(kda): 扩展 A2/A3 上游用例支持并优化 Chunk 前反向性能",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1687",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-17T03:57:43Z",
-      "createdAt": "2026-12-17T03:04:10Z",
-      "headRef": "codex/kda-fla-compat-25cases-20261216",
       "labels": []
     },
     {
@@ -62,18 +74,6 @@
       "updatedAt": "2026-12-16T17:04:41Z",
       "createdAt": "2026-12-16T17:04:18Z",
       "headRef": "chenxi/kda-fwd-prepare-wy-rhs",
-      "labels": []
-    },
-    {
-      "number": 1681,
-      "title": "fix(kda): 调整 Finalize 中 D 的累加顺序以改善 dA 精度",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1681",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-16T16:34:26Z",
-      "createdAt": "2026-12-16T16:21:56Z",
-      "headRef": "chenxi/kda-bwd-da-qpos-kneg",
       "labels": []
     },
     {
@@ -134,18 +134,6 @@
       "updatedAt": "2026-12-17T02:17:26Z",
       "createdAt": "2026-12-16T08:12:07Z",
       "headRef": "codex/kda-v2-routing-1589-v26.12.0",
-      "labels": []
-    },
-    {
-      "number": 1668,
-      "title": "fix(recurrent_kda): 在 Tiling 阶段拒绝非有限 scale（v26.12.0）",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1668",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-17T04:20:16Z",
-      "createdAt": "2026-12-16T07:00:06Z",
-      "headRef": "fix/recurrent-kda-nonfinite-scale-v26.12.0",
       "labels": []
     },
     {
@@ -210,12 +198,12 @@
     },
     {
       "number": 1644,
-      "title": "perf(gdn): A6 ChunkFwdO 按 K head 分核并跨轮复用 Q/K",
+      "title": "perf(gdn): 优化 A6 ChunkFwdO 的 HV 连续分核与 Q/K 跨包复用",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1644",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T09:31:16Z",
+      "updatedAt": "2026-12-18T01:50:46Z",
       "createdAt": "2026-12-15T02:50:34Z",
       "headRef": "codex/a6-chunk-fwd-o-perf",
       "labels": []
@@ -479,7 +467,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-16T06:42:27Z",
+      "updatedAt": "2026-12-18T02:44:13Z",
       "createdAt": "2026-12-10T08:50:28Z",
       "headRef": "fix/recurrent-kda-nonfinite-scale",
       "labels": []
@@ -503,7 +491,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T06:13:32Z",
+      "updatedAt": "2026-12-17T17:47:45Z",
       "createdAt": "2026-12-09T08:59:49Z",
       "headRef": "codex/a6-prepare-head-balance",
       "labels": []
@@ -721,7 +709,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-16T14:58:45Z",
+      "updatedAt": "2026-12-18T02:18:51Z",
       "createdAt": "2026-12-02T15:38:24Z",
       "headRef": "feat/chunk32-disable-recompute",
       "labels": []
@@ -3562,6 +3550,18 @@
       "labels": []
     },
     {
+      "number": 1687,
+      "title": "feat(kda): 扩展 A2/A3 上游用例支持并优化 Chunk 前反向性能",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1687",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-17T14:55:38Z",
+      "updatedAt": "2026-12-17T14:55:38Z",
+      "createdAt": "2026-12-17T03:04:10Z",
+      "headRef": "codex/kda-fla-compat-25cases-20261216",
+      "labels": []
+    },
+    {
       "number": 1685,
       "title": "ci: 逐包上传 OBS，优先回归 A2 ARM 和 A5 x86，Daily 调整至北京时间 00:30",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1685",
@@ -3607,6 +3607,18 @@
       "updatedAt": "2026-12-16T09:14:30Z",
       "createdAt": "2026-12-16T08:20:30Z",
       "headRef": "fix/v26.12.0-finalize-wy-ub-war",
+      "labels": []
+    },
+    {
+      "number": 1668,
+      "title": "fix(recurrent_kda): 在 Tiling 阶段拒绝非有限 scale（v26.12.0）",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1668",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-18T02:28:03Z",
+      "updatedAt": "2026-12-18T02:28:03Z",
+      "createdAt": "2026-12-16T07:00:06Z",
+      "headRef": "fix/recurrent-kda-nonfinite-scale-v26.12.0",
       "labels": []
     },
     {
