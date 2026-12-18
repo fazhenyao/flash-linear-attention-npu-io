@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-18T10:59:04+08:00",
+  "generatedAt": "2026-12-18T19:43:02+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
   "total": 1020,
   "items": [
+    {
+      "number": 1700,
+      "title": "perf(gdn): 优化 A6 ChunkFwdO 的 HV 连续分核与 Q/K 跨包复用",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1700",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-18T08:04:51Z",
+      "createdAt": "2026-12-18T06:57:13Z",
+      "headRef": "codex/a6-chunk-fwd-o-hv-reuse",
+      "labels": []
+    },
     {
       "number": 1698,
       "title": "fix(ci): 按计划提交补齐缺失的 Git 对象，并对 Daily ATK 精度失败复测一次",
@@ -11,7 +23,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T01:38:14Z",
+      "updatedAt": "2026-12-18T03:49:18Z",
       "createdAt": "2026-12-18T01:38:13Z",
       "headRef": "codex/daily-recover-blobs-retry-atk",
       "labels": []
@@ -23,7 +35,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T02:17:23Z",
+      "updatedAt": "2026-12-18T09:04:02Z",
       "createdAt": "2026-12-18T01:05:27Z",
       "headRef": "causal_convld_prof_main",
       "labels": []
@@ -35,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T01:50:29Z",
+      "updatedAt": "2026-12-18T10:04:26Z",
       "createdAt": "2026-12-17T11:54:03Z",
       "headRef": "main",
       "labels": []
@@ -131,7 +143,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T02:17:26Z",
+      "updatedAt": "2026-12-18T07:00:11Z",
       "createdAt": "2026-12-16T08:12:07Z",
       "headRef": "codex/kda-v2-routing-1589-v26.12.0",
       "labels": []
@@ -155,7 +167,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-16T06:32:59Z",
+      "updatedAt": "2026-12-18T07:30:56Z",
       "createdAt": "2026-12-16T03:31:22Z",
       "headRef": "fix/causal-conv1d-null-block-sentinel",
       "labels": []
@@ -179,7 +191,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T08:17:35Z",
+      "updatedAt": "2026-12-18T10:38:41Z",
       "createdAt": "2026-12-15T15:01:36Z",
       "headRef": "perf/a6-chunk-kda-bwd-finalize",
       "labels": []
@@ -197,25 +209,13 @@
       "labels": []
     },
     {
-      "number": 1644,
-      "title": "perf(gdn): 优化 A6 ChunkFwdO 的 HV 连续分核与 Q/K 跨包复用",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1644",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-18T01:50:46Z",
-      "createdAt": "2026-12-15T02:50:34Z",
-      "headRef": "codex/a6-chunk-fwd-o-perf",
-      "labels": []
-    },
-    {
       "number": 1640,
       "title": "perf: 优化 A6 Finalize 状态预取与未满核任务调度",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1640",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T09:25:57Z",
+      "updatedAt": "2026-12-18T11:08:45Z",
       "createdAt": "2026-12-15T01:54:20Z",
       "headRef": "woey/a6-finalize-four-head-window",
       "labels": []
@@ -359,7 +359,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T07:32:49Z",
+      "updatedAt": "2026-12-18T09:30:36Z",
       "createdAt": "2026-12-11T07:32:15Z",
       "headRef": "performance_optimization_for_RecurrentGDN",
       "labels": []
@@ -461,18 +461,6 @@
       "labels": []
     },
     {
-      "number": 1585,
-      "title": "fix(recurrent_kda): 在 Tiling 阶段拒绝非有限 scale",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1585",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-18T02:44:13Z",
-      "createdAt": "2026-12-10T08:50:28Z",
-      "headRef": "fix/recurrent-kda-nonfinite-scale",
-      "labels": []
-    },
-    {
       "number": 1584,
       "title": "fix(ci): 模型回归支持正式 post 修订版本",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1584",
@@ -485,18 +473,6 @@
       "labels": []
     },
     {
-      "number": 1580,
-      "title": "perf(gdn): 按 chunk 和 V head 均衡分配 A6 Prepare 任务",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1580",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-17T17:47:45Z",
-      "createdAt": "2026-12-09T08:59:49Z",
-      "headRef": "codex/a6-prepare-head-balance",
-      "labels": []
-    },
-    {
       "number": 1576,
       "title": "docs(atk): document sanitizer and racecheck requirements",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1576",
@@ -506,18 +482,6 @@
       "updatedAt": "2026-12-09T08:29:12Z",
       "createdAt": "2026-12-09T08:29:11Z",
       "headRef": "docs/atk-sanitizer-racecheck-verification",
-      "labels": []
-    },
-    {
-      "number": 1566,
-      "title": "perf(gdn): chunk_fwd_h CP 切分引擎",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1566",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-15T02:53:40Z",
-      "createdAt": "2026-12-09T02:24:47Z",
-      "headRef": "cp-1493-sync",
       "labels": []
     },
     {
@@ -539,7 +503,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T12:23:39Z",
+      "updatedAt": "2026-12-18T10:44:15Z",
       "createdAt": "2026-12-08T10:20:18Z",
       "headRef": "codex/gdn2-bwd-a3-prototype",
       "labels": []
@@ -709,7 +673,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T02:18:51Z",
+      "updatedAt": "2026-12-18T07:45:01Z",
       "createdAt": "2026-12-02T15:38:24Z",
       "headRef": "feat/chunk32-disable-recompute",
       "labels": []
@@ -3538,6 +3502,18 @@
       "labels": []
     },
     {
+      "number": 1699,
+      "title": "ci: 将 daily.yml 重命名为 Nightly-CI-Version-pipeline_fla.yml 并更新引用",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1699",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-18T08:01:03Z",
+      "updatedAt": "2026-12-18T08:01:03Z",
+      "createdAt": "2026-12-18T03:49:09Z",
+      "headRef": "codex/rename-nightly-ci-version-fla",
+      "labels": []
+    },
+    {
       "number": 1689,
       "title": "fix(ci): 将 A2 发布 Runner 调度标签迁移到 179.176.3.3",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1689",
@@ -3994,6 +3970,18 @@
       "labels": []
     },
     {
+      "number": 1585,
+      "title": "fix(recurrent_kda): 在 Tiling 阶段拒绝非有限 scale",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1585",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-18T06:42:27Z",
+      "updatedAt": "2026-12-18T06:42:27Z",
+      "createdAt": "2026-12-10T08:50:28Z",
+      "headRef": "fix/recurrent-kda-nonfinite-scale",
+      "labels": []
+    },
+    {
       "number": 1582,
       "title": "fix(ci): 恢复模型回归 Actions 入口",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1582",
@@ -4015,6 +4003,18 @@
       "updatedAt": "2026-12-10T03:57:39Z",
       "createdAt": "2026-12-10T01:34:16Z",
       "headRef": "ci/pr-model-regression-20261210",
+      "labels": []
+    },
+    {
+      "number": 1580,
+      "title": "perf(gdn): 按 chunk 和 V head 均衡分配 A6 Prepare 任务",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1580",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-18T07:49:08Z",
+      "updatedAt": "2026-12-18T07:49:08Z",
+      "createdAt": "2026-12-09T08:59:49Z",
+      "headRef": "codex/a6-prepare-head-balance",
       "labels": []
     },
     {
