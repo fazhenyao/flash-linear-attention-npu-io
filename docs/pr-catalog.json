@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-18T19:43:02+08:00",
+  "generatedAt": "2026-12-19T10:55:46+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1020,
+  "total": 1023,
   "items": [
+    {
+      "number": 1703,
+      "title": "feat(ascendc): add single-kernel fused `flash_gdn_grad` backward operator for `chunk_size=32` on Ascend 950",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1703",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-19T02:29:47Z",
+      "createdAt": "2026-12-19T02:16:21Z",
+      "headRef": "feat/flash-gdn-grad-c32",
+      "labels": []
+    },
+    {
+      "number": 1702,
+      "title": "feat: remove A6 recompute input transposes",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1702",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-18T16:05:48Z",
+      "createdAt": "2026-12-18T15:16:58Z",
+      "headRef": "A6_recompute",
+      "labels": []
+    },
+    {
+      "number": 1701,
+      "title": "feat(kda): 支持多卡 CP、单卡 Intra-Card CP 和 NPU Graph 变长回放",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1701",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-18T15:15:49Z",
+      "createdAt": "2026-12-18T15:15:49Z",
+      "headRef": "feat/kda-phase2-cp-graph",
+      "labels": []
+    },
     {
       "number": 1700,
       "title": "perf(gdn): 优化 A6 ChunkFwdO 的 HV 连续分核与 Q/K 跨包复用",
@@ -35,7 +71,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T09:04:02Z",
+      "updatedAt": "2026-12-19T00:37:37Z",
       "createdAt": "2026-12-18T01:05:27Z",
       "headRef": "causal_convld_prof_main",
       "labels": []
@@ -59,7 +95,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T20:43:34Z",
+      "updatedAt": "2026-12-18T17:27:56Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -143,7 +179,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T07:00:11Z",
+      "updatedAt": "2026-12-19T02:36:25Z",
       "createdAt": "2026-12-16T08:12:07Z",
       "headRef": "codex/kda-v2-routing-1589-v26.12.0",
       "labels": []
@@ -191,7 +227,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T10:38:41Z",
+      "updatedAt": "2026-12-18T11:58:59Z",
       "createdAt": "2026-12-15T15:01:36Z",
       "headRef": "perf/a6-chunk-kda-bwd-finalize",
       "labels": []
@@ -227,7 +263,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-16T09:26:35Z",
+      "updatedAt": "2026-12-18T17:27:39Z",
       "createdAt": "2026-12-15T01:36:05Z",
       "headRef": "tmp/kda-fwd-direct-a2-a5-20261214",
       "labels": []
@@ -395,7 +431,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-11T22:05:52Z",
+      "updatedAt": "2026-12-19T02:38:53Z",
       "createdAt": "2026-12-11T01:41:07Z",
       "headRef": "codex/chunk-fwd-h-t01",
       "labels": []
