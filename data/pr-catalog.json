@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:10:38+08:00",
+  "generatedAt": "2026-12-20T10:40:25+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
   "total": 1024,
@@ -35,7 +35,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-19T10:52:27Z",
+      "updatedAt": "2026-12-19T11:16:12Z",
       "createdAt": "2026-12-18T15:16:58Z",
       "headRef": "A6_recompute",
       "labels": []
@@ -47,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-19T06:30:58Z",
+      "updatedAt": "2026-12-19T12:27:57Z",
       "createdAt": "2026-12-18T15:15:49Z",
       "headRef": "feat/kda-phase2-cp-graph",
       "labels": []
