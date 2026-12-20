@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-20T10:40:25+08:00",
+  "generatedAt": "2026-12-20T19:18:40+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1024,
+  "total": 1025,
   "items": [
+    {
+      "number": 1707,
+      "title": "ci: Daily 仅对 v26.12.0 执行全量 ATK",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1707",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-20T07:43:10Z",
+      "createdAt": "2026-12-20T07:43:09Z",
+      "headRef": "codex/daily-atk-v26-12-only",
+      "labels": []
+    },
     {
       "number": 1706,
       "title": "fix: 修复 A5 GDN chunk64 前向导出 q_hat 时的读写竞争",
@@ -38,18 +50,6 @@
       "updatedAt": "2026-12-19T11:16:12Z",
       "createdAt": "2026-12-18T15:16:58Z",
       "headRef": "A6_recompute",
-      "labels": []
-    },
-    {
-      "number": 1701,
-      "title": "feat(kda): 支持 CP 反向 FP32 门控，公开 NPU Graph 变长索引算子",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1701",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-19T12:27:57Z",
-      "createdAt": "2026-12-18T15:15:49Z",
-      "headRef": "feat/kda-phase2-cp-graph",
       "labels": []
     },
     {
@@ -395,7 +395,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T09:30:36Z",
+      "updatedAt": "2026-12-20T08:54:08Z",
       "createdAt": "2026-12-11T07:32:15Z",
       "headRef": "performance_optimization_for_RecurrentGDN",
       "labels": []
@@ -3535,6 +3535,18 @@
       "updatedAt": "2026-06-30T20:39:09Z",
       "createdAt": "2026-06-03T07:10:32Z",
       "headRef": "github-cherry-zhang-e-old-dqkwg",
+      "labels": []
+    },
+    {
+      "number": 1701,
+      "title": "feat(kda): 支持 CP 反向 FP32 门控，公开 NPU Graph 变长索引算子",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1701",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-20T05:40:44Z",
+      "updatedAt": "2026-12-20T05:40:44Z",
+      "createdAt": "2026-12-18T15:15:49Z",
+      "headRef": "feat/kda-phase2-cp-graph",
       "labels": []
     },
     {
