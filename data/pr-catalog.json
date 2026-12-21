@@ -1,17 +1,53 @@
 {
-  "generatedAt": "2026-12-20T19:18:40+08:00",
+  "generatedAt": "2026-12-21T10:56:28+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1025,
+  "total": 1028,
   "items": [
     {
+      "number": 1710,
+      "title": "feat(gdn): support optional BF16 and FP32 checkpoint export in Ascend 950 CHUNK32 prefill",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1710",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-21T02:42:01Z",
+      "createdAt": "2026-12-21T02:20:26Z",
+      "headRef": "feat/gdn-selective-checkpoint-v5",
+      "labels": []
+    },
+    {
+      "number": 1709,
+      "title": "docs(gdn): 补充 GVA 取值 1~16 的约束描述",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1709",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-20T14:54:02Z",
+      "createdAt": "2026-12-20T14:49:54Z",
+      "headRef": "GVA_doc",
+      "labels": []
+    },
+    {
+      "number": 1708,
+      "title": "feat: 新增 A2/A3 FlashKdaFwd C64 前向算子和内部 ACLNN 接口",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1708",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-20T11:55:52Z",
+      "createdAt": "2026-12-20T11:55:52Z",
+      "headRef": "codex/flash-kda-fwd-inner",
+      "labels": []
+    },
+    {
       "number": 1707,
-      "title": "ci: Daily 仅对 v26.12.0 执行全量 ATK",
+      "title": "ci: 资源受限期间 Daily 仅对 v26.12.0 跑全量 ATK",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1707",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-20T07:43:10Z",
+      "updatedAt": "2026-12-21T02:52:23Z",
       "createdAt": "2026-12-20T07:43:09Z",
       "headRef": "codex/daily-atk-v26-12-only",
       "labels": []
@@ -47,7 +83,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-19T11:16:12Z",
+      "updatedAt": "2026-12-21T02:22:12Z",
       "createdAt": "2026-12-18T15:16:58Z",
       "headRef": "A6_recompute",
       "labels": []
@@ -107,7 +143,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T17:27:56Z",
+      "updatedAt": "2026-12-21T02:54:43Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -395,7 +431,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-20T08:54:08Z",
+      "updatedAt": "2026-12-21T02:13:05Z",
       "createdAt": "2026-12-11T07:32:15Z",
       "headRef": "performance_optimization_for_RecurrentGDN",
       "labels": []
@@ -709,7 +745,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T07:45:01Z",
+      "updatedAt": "2026-12-21T02:42:10Z",
       "createdAt": "2026-12-02T15:38:24Z",
       "headRef": "feat/chunk32-disable-recompute",
       "labels": []
@@ -949,7 +985,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-16T07:21:36Z",
+      "updatedAt": "2026-12-21T02:51:08Z",
       "createdAt": "2026-11-25T03:33:38Z",
       "headRef": "feat/vdn-forward-910b",
       "labels": []
