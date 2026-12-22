@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-22T12:41:14+08:00",
+  "generatedAt": "2026-12-22T21:05:57+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1039,
+  "total": 1042,
   "items": [
+    {
+      "number": 1736,
+      "title": "fix(causal_conv1d_bwd): tree reduction for fp32 direct-path dw/db",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1736",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-22T08:55:41Z",
+      "createdAt": "2026-12-22T08:55:40Z",
+      "headRef": "fix/causal_conv1d_bwd-fp32-reduction",
+      "labels": []
+    },
+    {
+      "number": 1734,
+      "title": "perf(gdn): A2 chunk_fwd_h 支持时间轴 CP 切分，提升长序列场景多核利用率",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1734",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-22T12:07:02Z",
+      "createdAt": "2026-12-22T07:48:16Z",
+      "headRef": "cp_a2",
+      "labels": []
+    },
+    {
+      "number": 1733,
+      "title": "perf(kda): 优化 A2/A5 kda_recoverssm_commit_compact_fused 双槽流水与自适应 L2 策略",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1733",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-22T11:01:45Z",
+      "createdAt": "2026-12-22T07:39:38Z",
+      "headRef": "perf/kda-recoverssm-a2-a5-opt",
+      "labels": []
+    },
     {
       "number": 1732,
       "title": "ci: 将 Daily 提前到北京时间 23:30 构建次日包",
@@ -23,7 +59,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-22T03:54:31Z",
+      "updatedAt": "2026-12-22T05:49:50Z",
       "createdAt": "2026-12-22T03:17:00Z",
       "headRef": "fix/gdn-bwd-intra-a5-sync-waw",
       "labels": []
@@ -47,7 +83,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-22T03:51:57Z",
+      "updatedAt": "2026-12-22T11:32:12Z",
       "createdAt": "2026-12-22T02:38:03Z",
       "headRef": "gdn_fwd_chunk_64_dev",
       "labels": []
@@ -71,7 +107,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-22T02:50:31Z",
+      "updatedAt": "2026-12-22T11:13:37Z",
       "createdAt": "2026-12-21T13:03:41Z",
       "headRef": "gdn_fwd_chunk_64_dev",
       "labels": []
@@ -110,42 +146,6 @@
       "updatedAt": "2026-12-21T07:53:27Z",
       "createdAt": "2026-12-21T07:37:20Z",
       "headRef": "docs/refresh-readme",
-      "labels": []
-    },
-    {
-      "number": 1717,
-      "title": "fix(kda): wait MTE2_S before A5 fallback reads A_log",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1717",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-21T10:33:04Z",
-      "createdAt": "2026-12-21T07:34:11Z",
-      "headRef": "main",
-      "labels": []
-    },
-    {
-      "number": 1716,
-      "title": "fix(kda): wait MTE2_S before A5 fallback reads A_log",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1716",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-21T10:10:22Z",
-      "createdAt": "2026-12-21T07:30:56Z",
-      "headRef": "v26.11.0",
-      "labels": []
-    },
-    {
-      "number": 1715,
-      "title": "fix(kda): wait MTE2_S before A5 fallback reads A_log",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1715",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-21T10:44:18Z",
-      "createdAt": "2026-12-21T07:29:31Z",
-      "headRef": "v26.12.0",
       "labels": []
     },
     {
@@ -227,7 +227,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-22T01:56:32Z",
+      "updatedAt": "2026-12-22T10:56:45Z",
       "createdAt": "2026-12-18T01:05:27Z",
       "headRef": "causal_convld_prof_main",
       "labels": []
@@ -239,7 +239,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T16:56:43Z",
+      "updatedAt": "2026-12-22T06:35:56Z",
       "createdAt": "2026-12-17T11:54:03Z",
       "headRef": "main",
       "labels": []
@@ -251,7 +251,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-22T03:19:05Z",
+      "updatedAt": "2026-12-22T07:10:41Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -390,12 +390,12 @@
     },
     {
       "number": 1640,
-      "title": "perf: 优化 A6 Finalize 状态预取与未满核任务调度",
+      "title": "perf: 优化 A6 Finalize 和 Dhu性能",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1640",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-22T04:14:23Z",
+      "updatedAt": "2026-12-22T12:50:22Z",
       "createdAt": "2026-12-15T01:54:20Z",
       "headRef": "woey/a6-finalize-four-head-window",
       "labels": []
@@ -527,7 +527,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T10:02:18Z",
+      "updatedAt": "2026-12-22T09:54:37Z",
       "createdAt": "2026-12-11T07:32:15Z",
       "headRef": "performance_optimization_for_RecurrentGDN",
       "labels": []
@@ -1081,7 +1081,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T09:36:47Z",
+      "updatedAt": "2026-12-22T11:11:40Z",
       "createdAt": "2026-11-25T03:33:38Z",
       "headRef": "feat/vdn-forward-910b",
       "labels": []
@@ -2464,7 +2464,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-10-31T03:41:10Z",
+      "updatedAt": "2026-12-22T08:22:20Z",
       "createdAt": "2026-10-10T15:37:09Z",
       "headRef": "examples/gdn-kda-cp",
       "labels": []
@@ -3679,6 +3679,42 @@
       "updatedAt": "2026-12-22T02:36:26Z",
       "createdAt": "2026-12-22T01:10:43Z",
       "headRef": "codex/a2-c2-barrier",
+      "labels": []
+    },
+    {
+      "number": 1717,
+      "title": "fix(kda): wait MTE2_S before A5 fallback reads A_log",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1717",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-22T08:19:03Z",
+      "updatedAt": "2026-12-22T08:19:04Z",
+      "createdAt": "2026-12-21T07:34:11Z",
+      "headRef": "main",
+      "labels": []
+    },
+    {
+      "number": 1716,
+      "title": "fix(kda): wait MTE2_S before A5 fallback reads A_log",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1716",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-22T08:18:34Z",
+      "updatedAt": "2026-12-22T08:18:34Z",
+      "createdAt": "2026-12-21T07:30:56Z",
+      "headRef": "v26.11.0",
+      "labels": []
+    },
+    {
+      "number": 1715,
+      "title": "fix(kda): wait MTE2_S before A5 fallback reads A_log",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1715",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-22T08:18:49Z",
+      "updatedAt": "2026-12-22T08:18:49Z",
+      "createdAt": "2026-12-21T07:29:31Z",
+      "headRef": "v26.12.0",
       "labels": []
     },
     {
