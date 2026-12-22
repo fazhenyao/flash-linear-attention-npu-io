@@ -1,9 +1,69 @@
 {
-  "generatedAt": "2026-12-21T21:42:49+08:00",
+  "generatedAt": "2026-12-22T12:41:14+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1035,
+  "total": 1039,
   "items": [
+    {
+      "number": 1732,
+      "title": "ci: 将 Daily 提前到北京时间 23:30 构建次日包",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1732",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-22T03:33:33Z",
+      "createdAt": "2026-12-22T03:33:32Z",
+      "headRef": "ci/daily-2330-shanghai",
+      "labels": []
+    },
+    {
+      "number": 1730,
+      "title": "fix(gdn): fix A5 ChunkGdnBwdIntra L1 MTE2 WAW race and AIV1 cross-core flag id",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1730",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-22T03:54:31Z",
+      "createdAt": "2026-12-22T03:17:00Z",
+      "headRef": "fix/gdn-bwd-intra-a5-sync-waw",
+      "labels": []
+    },
+    {
+      "number": 1729,
+      "title": "fix(gdn): 在 A2 chunk_fwd_h 的 C2 结束后同步矩阵流水 [v26.12.0 backport]",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1729",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-22T04:25:47Z",
+      "createdAt": "2026-12-22T02:51:23Z",
+      "headRef": "backport/c2-barrier-v26.12.0",
+      "labels": []
+    },
+    {
+      "number": 1728,
+      "title": "Gdn fwd chunk 64 dev",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1728",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-22T03:51:57Z",
+      "createdAt": "2026-12-22T02:38:03Z",
+      "headRef": "gdn_fwd_chunk_64_dev",
+      "labels": []
+    },
+    {
+      "number": 1727,
+      "title": "GDN support AICore Soft Partition",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1727",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-22T03:17:59Z",
+      "createdAt": "2026-12-22T02:23:21Z",
+      "headRef": "main",
+      "labels": []
+    },
     {
       "number": 1725,
       "title": "fix: 限制 GDN Chunk64 工作区大小并在校验报错中标明 Python 参数名",
@@ -11,33 +71,9 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T13:35:46Z",
+      "updatedAt": "2026-12-22T02:50:31Z",
       "createdAt": "2026-12-21T13:03:41Z",
       "headRef": "gdn_fwd_chunk_64_dev",
-      "labels": []
-    },
-    {
-      "number": 1724,
-      "title": "fix: [v26.12.0] 修复 Ascend 950 GDN 前向 q_hat 导出竞争并优先使用三段式",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1724",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-21T13:41:17Z",
-      "createdAt": "2026-12-21T12:11:39Z",
-      "headRef": "fix/v26.12.0-ascend950-gdn-prepare-first",
-      "labels": []
-    },
-    {
-      "number": 1723,
-      "title": "fix: 修复 Ascend 950 GDN 前向 q_hat 导出竞争并优先使用三段式",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1723",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-21T13:41:18Z",
-      "createdAt": "2026-12-21T12:11:36Z",
-      "headRef": "fix/ascend950-gdn-prepare-first",
       "labels": []
     },
     {
@@ -126,12 +162,12 @@
     },
     {
       "number": 1708,
-      "title": "feat: 新增 A2/A3 FlashKdaFwd C64 前向算子和内部 ACLNN 接口",
+      "title": "feat: 新增 A2/A3 FlashKdaFwd C32 前向算子和内部 ACLNN 接口",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1708",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-20T11:55:52Z",
+      "updatedAt": "2026-12-22T02:01:39Z",
       "createdAt": "2026-12-20T11:55:52Z",
       "headRef": "codex/flash-kda-fwd-inner",
       "labels": []
@@ -191,7 +227,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T09:49:38Z",
+      "updatedAt": "2026-12-22T01:56:32Z",
       "createdAt": "2026-12-18T01:05:27Z",
       "headRef": "causal_convld_prof_main",
       "labels": []
@@ -203,7 +239,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T13:38:40Z",
+      "updatedAt": "2026-12-21T16:56:43Z",
       "createdAt": "2026-12-17T11:54:03Z",
       "headRef": "main",
       "labels": []
@@ -215,7 +251,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T13:04:45Z",
+      "updatedAt": "2026-12-22T03:19:05Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -359,7 +395,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T12:57:22Z",
+      "updatedAt": "2026-12-22T04:14:23Z",
       "createdAt": "2026-12-15T01:54:20Z",
       "headRef": "woey/a6-finalize-four-head-window",
       "labels": []
@@ -805,7 +841,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T06:59:28Z",
+      "updatedAt": "2026-12-21T17:40:07Z",
       "createdAt": "2026-12-02T15:38:24Z",
       "headRef": "feat/chunk32-disable-recompute",
       "labels": []
@@ -2572,7 +2608,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-24T07:42:55Z",
+      "updatedAt": "2026-12-21T23:13:15Z",
       "createdAt": "2026-09-24T07:42:52Z",
       "headRef": "revert-758-v26.9.0",
       "labels": []
@@ -2608,7 +2644,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-23T07:57:30Z",
+      "updatedAt": "2026-12-21T21:10:55Z",
       "createdAt": "2026-09-23T07:53:54Z",
       "headRef": "codex/remove-kkt-python-contract-main",
       "labels": []
@@ -2776,7 +2812,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-14T18:18:00Z",
+      "updatedAt": "2026-12-22T01:12:14Z",
       "createdAt": "2026-09-14T18:00:29Z",
       "headRef": "fix_fwd_o_add_mul",
       "labels": []
@@ -3631,6 +3667,18 @@
       "updatedAt": "2026-06-30T20:39:09Z",
       "createdAt": "2026-06-03T07:10:32Z",
       "headRef": "github-cherry-zhang-e-old-dqkwg",
+      "labels": []
+    },
+    {
+      "number": 1726,
+      "title": "fix(gdn): 在 A2 chunk_fwd_h 的 C2 结束后同步矩阵流水",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1726",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-22T02:36:26Z",
+      "updatedAt": "2026-12-22T02:36:26Z",
+      "createdAt": "2026-12-22T01:10:43Z",
+      "headRef": "codex/a2-c2-barrier",
       "labels": []
     },
     {
