@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-23T11:53:13+08:00",
+  "generatedAt": "2026-12-23T20:49:20+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1045,
+  "total": 1048,
   "items": [
+    {
+      "number": 1745,
+      "title": "[perf] Eliminate redundant ViewCopy, fast-path op_api, extend A6 vStep slicing",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1745",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-23T09:25:12Z",
+      "createdAt": "2026-12-23T08:44:21Z",
+      "headRef": "performance_optimization_for_RecurrentGDN",
+      "labels": []
+    },
+    {
+      "number": 1744,
+      "title": "refactor(kda_recoverssm): unify 6-vector plan interface",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1744",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-23T10:20:41Z",
+      "createdAt": "2026-12-23T08:09:31Z",
+      "headRef": "refactor/kda-recoverssm-interface-aclnn-inner",
+      "labels": []
+    },
+    {
+      "number": 1743,
+      "title": "ci: Daily 编包与回归使用最新匹配的 CANN 快照，隔离 Release 环境",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1743",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-23T12:18:42Z",
+      "createdAt": "2026-12-23T08:00:59Z",
+      "headRef": "ci/daily-cann-snapshot-ea7e62df",
+      "labels": []
+    },
     {
       "number": 1742,
       "title": "fix(gdn): add PIPE_MTE2 barrier after ClearL1 in A5 ChunkGdnBwdIntra",
@@ -11,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T03:32:58Z",
+      "updatedAt": "2026-12-23T05:26:25Z",
       "createdAt": "2026-12-23T03:27:18Z",
       "headRef": "issue1601_main",
       "labels": []
@@ -23,7 +59,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T03:33:11Z",
+      "updatedAt": "2026-12-23T05:35:46Z",
       "createdAt": "2026-12-23T03:26:19Z",
       "headRef": "issue1601_v2612",
       "labels": []
@@ -35,7 +71,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T03:33:33Z",
+      "updatedAt": "2026-12-23T05:15:17Z",
       "createdAt": "2026-12-23T03:25:14Z",
       "headRef": "issue1601_v2611",
       "labels": []
@@ -59,7 +95,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T03:17:30Z",
+      "updatedAt": "2026-12-23T12:24:22Z",
       "createdAt": "2026-12-22T07:48:16Z",
       "headRef": "cp_a2",
       "labels": []
@@ -71,7 +107,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T02:53:37Z",
+      "updatedAt": "2026-12-23T06:55:56Z",
       "createdAt": "2026-12-22T07:39:38Z",
       "headRef": "perf/kda-recoverssm-a2-a5-opt",
       "labels": []
@@ -83,7 +119,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-22T05:49:50Z",
+      "updatedAt": "2026-12-23T09:02:47Z",
       "createdAt": "2026-12-22T03:17:00Z",
       "headRef": "fix/gdn-bwd-intra-a5-sync-waw",
       "labels": []
@@ -239,7 +275,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T01:40:24Z",
+      "updatedAt": "2026-12-23T10:43:34Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -323,7 +359,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T08:38:40Z",
+      "updatedAt": "2026-12-23T08:12:44Z",
       "createdAt": "2026-12-16T08:12:07Z",
       "headRef": "codex/kda-v2-routing-1589-v26.12.0",
       "labels": []
@@ -497,25 +533,13 @@
       "labels": []
     },
     {
-      "number": 1602,
-      "title": "[fix] Performance optimization for RecurrentGDN",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1602",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-22T13:37:13Z",
-      "createdAt": "2026-12-11T07:32:15Z",
-      "headRef": "performance_optimization_for_RecurrentGDN",
-      "labels": []
-    },
-    {
       "number": 1600,
       "title": "perf(kda): 前向优先走 V2 并支持空序列",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1600",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T07:15:03Z",
+      "updatedAt": "2026-12-23T12:26:46Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
       "labels": []
@@ -2572,7 +2596,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-30T03:18:41Z",
+      "updatedAt": "2026-12-23T07:22:40Z",
       "createdAt": "2026-09-24T15:53:48Z",
       "headRef": "feat/gdn-a2a3-h-export-0924",
       "labels": []
@@ -2608,7 +2632,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-23T07:57:33Z",
+      "updatedAt": "2026-12-23T07:21:14Z",
       "createdAt": "2026-09-23T07:53:56Z",
       "headRef": "codex/remove-kkt-python-contract-v26.9.0",
       "labels": []
@@ -3220,7 +3244,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-08-14T09:15:18Z",
+      "updatedAt": "2026-12-23T07:24:15Z",
       "createdAt": "2026-08-07T02:37:41Z",
       "headRef": "perf",
       "labels": []
@@ -4219,6 +4243,18 @@
       "updatedAt": "2026-12-13T16:24:39Z",
       "createdAt": "2026-12-12T15:05:56Z",
       "headRef": "chore/aclnn-cpp-codeowners",
+      "labels": []
+    },
+    {
+      "number": 1602,
+      "title": "[fix] Performance optimization for RecurrentGDN",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1602",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-23T07:42:42Z",
+      "updatedAt": "2026-12-23T07:42:42Z",
+      "createdAt": "2026-12-11T07:32:15Z",
+      "headRef": "performance_optimization_for_RecurrentGDN",
       "labels": []
     },
     {
