@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2026-12-23T20:49:20+08:00",
+  "generatedAt": "2026-12-24T11:56:36+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1048,
+  "total": 1049,
   "items": [
+    {
+      "number": 1752,
+      "title": "perf(recurrent_gated_delta_rule): split value dim across AIV tasks on arch22",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1752",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-24T03:55:44Z",
+      "createdAt": "2026-12-24T03:34:59Z",
+      "headRef": "perf/rgdr-vsplit-v-task",
+      "labels": []
+    },
+    {
+      "number": 1750,
+      "title": "perf(kda): 优化 A2/A3 ChunkKdaFwdPrepare 的 Raw 搬运与 Q/K 归一化流水",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1750",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-23T17:04:39Z",
+      "createdAt": "2026-12-23T17:04:37Z",
+      "headRef": "perf/kda-prepare-arch22",
+      "labels": []
+    },
     {
       "number": 1745,
       "title": "[perf] Eliminate redundant ViewCopy, fast-path op_api, extend A6 vStep slicing",
@@ -23,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T10:20:41Z",
+      "updatedAt": "2026-12-24T02:42:35Z",
       "createdAt": "2026-12-23T08:09:31Z",
       "headRef": "refactor/kda-recoverssm-interface-aclnn-inner",
       "labels": []
@@ -35,45 +59,9 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T12:18:42Z",
+      "updatedAt": "2026-12-24T03:25:24Z",
       "createdAt": "2026-12-23T08:00:59Z",
       "headRef": "ci/daily-cann-snapshot-ea7e62df",
-      "labels": []
-    },
-    {
-      "number": 1742,
-      "title": "fix(gdn): add PIPE_MTE2 barrier after ClearL1 in A5 ChunkGdnBwdIntra",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1742",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-23T05:26:25Z",
-      "createdAt": "2026-12-23T03:27:18Z",
-      "headRef": "issue1601_main",
-      "labels": []
-    },
-    {
-      "number": 1741,
-      "title": "fix(gdn): add PIPE_MTE2 barrier after ClearL1 in A5 ChunkGdnBwdIntra (v26.12.0)",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1741",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-23T05:35:46Z",
-      "createdAt": "2026-12-23T03:26:19Z",
-      "headRef": "issue1601_v2612",
-      "labels": []
-    },
-    {
-      "number": 1740,
-      "title": "fix(gdn): fix A5 ChunkGdnBwdIntra L1 MTE2 WAW and backport Finalize UB sync (v26.11.0)",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1740",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-23T05:15:17Z",
-      "createdAt": "2026-12-23T03:25:14Z",
-      "headRef": "issue1601_v2611",
       "labels": []
     },
     {
@@ -86,18 +74,6 @@
       "updatedAt": "2026-12-22T08:55:41Z",
       "createdAt": "2026-12-22T08:55:40Z",
       "headRef": "fix/causal_conv1d_bwd-fp32-reduction",
-      "labels": []
-    },
-    {
-      "number": 1734,
-      "title": "perf(gdn): A2 chunk_fwd_h 支持时间轴 CP 切分，提升长序列场景多核利用率",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1734",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-23T12:24:22Z",
-      "createdAt": "2026-12-22T07:48:16Z",
-      "headRef": "cp_a2",
       "labels": []
     },
     {
@@ -203,7 +179,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-22T02:01:39Z",
+      "updatedAt": "2026-12-24T03:41:44Z",
       "createdAt": "2026-12-20T11:55:52Z",
       "headRef": "codex/flash-kda-fwd-inner",
       "labels": []
@@ -257,25 +233,13 @@
       "labels": []
     },
     {
-      "number": 1696,
-      "title": "perf(gdn): 为 A2 chunk_fwd_h 增加时间轴 CP 切分",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1696",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-22T06:35:56Z",
-      "createdAt": "2026-12-17T11:54:03Z",
-      "headRef": "main",
-      "labels": []
-    },
-    {
       "number": 1688,
       "title": "feat: 支持 ChunkFwdH、DHU 与 GDN 反向四段式 <<<>>> 直调",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1688",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T10:43:34Z",
+      "updatedAt": "2026-12-24T02:22:15Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -491,7 +455,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-19T08:01:25Z",
+      "updatedAt": "2026-12-24T02:46:28Z",
       "createdAt": "2026-12-13T16:18:06Z",
       "headRef": "fix/atk-kda-smoke-prior-state",
       "labels": []
@@ -503,7 +467,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-19T08:01:26Z",
+      "updatedAt": "2026-12-24T02:46:38Z",
       "createdAt": "2026-12-13T16:08:17Z",
       "headRef": "fix/atk-kda-gate-domain",
       "labels": []
@@ -539,7 +503,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T12:26:46Z",
+      "updatedAt": "2026-12-23T15:49:19Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
       "labels": []
@@ -683,7 +647,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T02:58:43Z",
+      "updatedAt": "2026-12-24T02:41:40Z",
       "createdAt": "2026-12-08T03:30:13Z",
       "headRef": "mfu/kda-tile304-ws-r5",
       "labels": []
@@ -841,7 +805,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-21T17:40:07Z",
+      "updatedAt": "2026-12-24T02:35:48Z",
       "createdAt": "2026-12-02T15:38:24Z",
       "headRef": "feat/chunk32-disable-recompute",
       "labels": []
@@ -2500,7 +2464,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-10-10T02:32:32Z",
+      "updatedAt": "2026-12-23T15:29:47Z",
       "createdAt": "2026-10-09T09:18:39Z",
       "headRef": "v26.9.1",
       "labels": []
@@ -2932,7 +2896,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-10-29T02:42:41Z",
+      "updatedAt": "2026-12-23T15:30:53Z",
       "createdAt": "2026-09-03T07:53:01Z",
       "headRef": "main",
       "labels": []
@@ -2956,7 +2920,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-14T02:19:40Z",
+      "updatedAt": "2026-12-23T19:28:01Z",
       "createdAt": "2026-08-31T02:02:05Z",
       "headRef": "feat/chunk-kda-bwd-prepare-a5-regbase",
       "labels": []
@@ -3064,7 +3028,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-07T15:16:57Z",
+      "updatedAt": "2026-12-23T21:33:18Z",
       "createdAt": "2026-08-24T14:59:12Z",
       "headRef": "chw_new_cumsum_kkt_solve_tri_simple",
       "labels": []
@@ -3388,7 +3352,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-07-24T10:16:51Z",
+      "updatedAt": "2026-12-23T15:32:27Z",
       "createdAt": "2026-07-20T06:40:59Z",
       "headRef": "codex/kda-recurrent-api",
       "labels": []
@@ -3412,7 +3376,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-07-18T06:06:36Z",
+      "updatedAt": "2026-12-23T13:26:41Z",
       "createdAt": "2026-07-17T11:17:34Z",
       "headRef": "codex/prepare-wy-repr-bwd-a5-vector",
       "labels": []
@@ -3544,7 +3508,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-07-07T17:29:48Z",
+      "updatedAt": "2026-12-23T17:34:21Z",
       "createdAt": "2026-07-07T17:29:38Z",
       "headRef": "codex/kda-tail-bulk-gate-prepare",
       "labels": []
@@ -3640,7 +3604,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-10-24T06:07:48Z",
+      "updatedAt": "2026-12-23T19:28:58Z",
       "createdAt": "2026-06-11T14:58:13Z",
       "headRef": "kda_merge_zcc_v2",
       "labels": []
@@ -3667,6 +3631,54 @@
       "updatedAt": "2026-06-30T20:39:09Z",
       "createdAt": "2026-06-03T07:10:32Z",
       "headRef": "github-cherry-zhang-e-old-dqkwg",
+      "labels": []
+    },
+    {
+      "number": 1749,
+      "title": "ci: 关闭 A2 和 A5 之间的失败联动取消",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1749",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-23T13:18:07Z",
+      "updatedAt": "2026-12-23T13:18:07Z",
+      "createdAt": "2026-12-23T13:16:55Z",
+      "headRef": "ci/independent-npu-platform-runs",
+      "labels": []
+    },
+    {
+      "number": 1742,
+      "title": "fix(gdn): add PIPE_MTE2 barrier after ClearL1 in A5 ChunkGdnBwdIntra",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1742",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-24T02:43:18Z",
+      "updatedAt": "2026-12-24T02:43:18Z",
+      "createdAt": "2026-12-23T03:27:18Z",
+      "headRef": "issue1601_main",
+      "labels": []
+    },
+    {
+      "number": 1741,
+      "title": "fix(gdn): add PIPE_MTE2 barrier after ClearL1 in A5 ChunkGdnBwdIntra (v26.12.0)",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1741",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-24T02:43:08Z",
+      "updatedAt": "2026-12-24T02:43:08Z",
+      "createdAt": "2026-12-23T03:26:19Z",
+      "headRef": "issue1601_v2612",
+      "labels": []
+    },
+    {
+      "number": 1734,
+      "title": "perf(gdn): A2 chunk_fwd_h 支持时间轴 CP 切分，提升长序列场景多核利用率",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1734",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-24T02:04:09Z",
+      "updatedAt": "2026-12-24T03:50:38Z",
+      "createdAt": "2026-12-22T07:48:16Z",
+      "headRef": "cp_a2",
       "labels": []
     },
     {
@@ -3700,7 +3712,7 @@
       "status": "merged",
       "statusText": "已合入",
       "mergedAt": "2026-12-22T02:36:26Z",
-      "updatedAt": "2026-12-22T02:36:26Z",
+      "updatedAt": "2026-12-24T03:50:45Z",
       "createdAt": "2026-12-22T01:10:43Z",
       "headRef": "codex/a2-c2-barrier",
       "labels": []
