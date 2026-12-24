@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-24T11:56:36+08:00",
+  "generatedAt": "2026-12-24T20:54:24+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1049,
+  "total": 1052,
   "items": [
+    {
+      "number": 1756,
+      "title": "[BugFix] 修复 GDN static kernel tiling 指针裸读",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1756",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-24T11:02:02Z",
+      "createdAt": "2026-12-24T08:35:11Z",
+      "headRef": "fix/static-kernel-tiling-access",
+      "labels": []
+    },
+    {
+      "number": 1755,
+      "title": " perf(kda): cache per-head exp(A_log) in recurrent_kda kernel gate path",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1755",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-24T08:22:58Z",
+      "createdAt": "2026-12-24T08:22:57Z",
+      "headRef": "perf_kda_recurrent_expcache",
+      "labels": []
+    },
+    {
+      "number": 1753,
+      "title": "perf(kda): lower chunk_kda_fwd V2 work-item threshold to 256 on A3",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1753",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-24T09:50:51Z",
+      "createdAt": "2026-12-24T07:59:15Z",
+      "headRef": "perf_kda_v2_threshold_a3",
+      "labels": []
+    },
     {
       "number": 1752,
       "title": "perf(recurrent_gated_delta_rule): split value dim across AIV tasks on arch22",
@@ -11,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T03:55:44Z",
+      "updatedAt": "2026-12-24T07:20:56Z",
       "createdAt": "2026-12-24T03:34:59Z",
       "headRef": "perf/rgdr-vsplit-v-task",
       "labels": []
@@ -35,31 +71,19 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T09:25:12Z",
+      "updatedAt": "2026-12-24T10:14:05Z",
       "createdAt": "2026-12-23T08:44:21Z",
       "headRef": "performance_optimization_for_RecurrentGDN",
       "labels": []
     },
     {
-      "number": 1744,
-      "title": "refactor(kda_recoverssm): unify 6-vector plan interface",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1744",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-24T02:42:35Z",
-      "createdAt": "2026-12-23T08:09:31Z",
-      "headRef": "refactor/kda-recoverssm-interface-aclnn-inner",
-      "labels": []
-    },
-    {
       "number": 1743,
-      "title": "ci: Daily 编包与回归使用最新匹配的 CANN 快照，隔离 Release 环境",
+      "title": "ci: Daily 和 Release 统一使用 CANN 最新匹配快照，按冒烟结果回滚 Daily latest",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1743",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T03:25:24Z",
+      "updatedAt": "2026-12-24T10:29:47Z",
       "createdAt": "2026-12-23T08:00:59Z",
       "headRef": "ci/daily-cann-snapshot-ea7e62df",
       "labels": []
@@ -239,7 +263,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T02:22:15Z",
+      "updatedAt": "2026-12-24T07:30:01Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -503,7 +527,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T15:49:19Z",
+      "updatedAt": "2026-12-24T09:59:29Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
       "labels": []
@@ -587,7 +611,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T06:18:35Z",
+      "updatedAt": "2026-12-24T09:48:03Z",
       "createdAt": "2026-12-10T10:40:34Z",
       "headRef": "feat/chunk-kda-fwd-native-launch",
       "labels": []
@@ -635,7 +659,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T10:44:15Z",
+      "updatedAt": "2026-12-24T12:11:24Z",
       "createdAt": "2026-12-08T10:20:18Z",
       "headRef": "codex/gdn2-bwd-a3-prototype",
       "labels": []
@@ -647,7 +671,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T02:41:40Z",
+      "updatedAt": "2026-12-24T09:56:36Z",
       "createdAt": "2026-12-08T03:30:13Z",
       "headRef": "mfu/kda-tile304-ws-r5",
       "labels": []
@@ -1804,7 +1828,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-11-08T06:09:04Z",
+      "updatedAt": "2026-12-24T07:48:49Z",
       "createdAt": "2026-11-05T07:47:45Z",
       "headRef": "codex/recurrent-gdn-v2-a5",
       "labels": []
@@ -2020,7 +2044,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-10-31T06:08:20Z",
+      "updatedAt": "2026-12-24T05:46:01Z",
       "createdAt": "2026-10-30T09:34:56Z",
       "headRef": "codex/final-chunk-fwd-h-a5",
       "labels": []
@@ -2044,7 +2068,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-10-30T09:24:22Z",
+      "updatedAt": "2026-12-24T11:45:21Z",
       "createdAt": "2026-10-29T23:09:07Z",
       "headRef": "codex/optimize-chunk-fwd-h-a5",
       "labels": []
@@ -3436,7 +3460,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-07-13T06:48:30Z",
+      "updatedAt": "2026-12-24T05:48:16Z",
       "createdAt": "2026-07-13T06:48:29Z",
       "headRef": "feat/example-ascendc-cumsum-kkt",
       "labels": []
@@ -3532,7 +3556,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-07-07T07:50:41Z",
+      "updatedAt": "2026-12-24T11:47:32Z",
       "createdAt": "2026-07-06T18:42:32Z",
       "headRef": "codex/kda-tail-block-mch2-validation",
       "labels": []
@@ -3643,6 +3667,18 @@
       "updatedAt": "2026-12-23T13:18:07Z",
       "createdAt": "2026-12-23T13:16:55Z",
       "headRef": "ci/independent-npu-platform-runs",
+      "labels": []
+    },
+    {
+      "number": 1744,
+      "title": "refactor(kda_recoverssm): unify 6-vector plan interface",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1744",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-24T10:03:15Z",
+      "updatedAt": "2026-12-24T10:35:42Z",
+      "createdAt": "2026-12-23T08:09:31Z",
+      "headRef": "refactor/kda-recoverssm-interface-aclnn-inner",
       "labels": []
     },
     {
