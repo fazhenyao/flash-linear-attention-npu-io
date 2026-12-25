@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-25T11:42:30+08:00",
+  "generatedAt": "2026-12-25T20:45:59+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1059,
+  "total": 1060,
   "items": [
+    {
+      "number": 1769,
+      "title": "fix: 保留 A5 ChunkGatedDeltaRuleFwdH 的 FP32 递推状态并优化矩阵乘",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1769",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-25T04:11:22Z",
+      "createdAt": "2026-12-25T03:45:36Z",
+      "headRef": "fix/1568-fp32-state",
+      "labels": []
+    },
     {
       "number": 1768,
       "title": "fix: 修复 ChunkKdaFwd 低精标杆溢出及指数模式处理",
@@ -11,7 +23,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-25T03:10:50Z",
+      "updatedAt": "2026-12-25T04:04:01Z",
       "createdAt": "2026-12-25T03:10:13Z",
       "headRef": "fix/1559-kda-reference",
       "labels": []
@@ -23,7 +35,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-25T03:10:40Z",
+      "updatedAt": "2026-12-25T04:52:24Z",
       "createdAt": "2026-12-25T03:10:06Z",
       "headRef": "fix/1555-wide-tail",
       "labels": []
@@ -35,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-25T03:40:05Z",
+      "updatedAt": "2026-12-25T10:15:40Z",
       "createdAt": "2026-12-25T02:59:13Z",
       "headRef": "gdn2",
       "labels": []
@@ -59,7 +71,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-25T01:52:22Z",
+      "updatedAt": "2026-12-25T05:44:32Z",
       "createdAt": "2026-12-25T01:52:20Z",
       "headRef": "fla_a3_kda_bwd",
       "labels": []
@@ -83,7 +95,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T15:37:08Z",
+      "updatedAt": "2026-12-25T08:31:36Z",
       "createdAt": "2026-12-24T15:37:08Z",
       "headRef": "perf/kda-fused-h2u1",
       "labels": []
@@ -527,7 +539,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-14T06:54:06Z",
+      "updatedAt": "2026-12-25T12:16:13Z",
       "createdAt": "2026-12-14T02:46:02Z",
       "headRef": "codex/kda-finalize-band-balance-1312",
       "labels": []
@@ -2833,7 +2845,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-17T01:22:55Z",
+      "updatedAt": "2026-12-25T09:56:28Z",
       "createdAt": "2026-09-15T06:18:36Z",
       "headRef": "pr/stable-abi-macro-v26.9.0",
       "labels": []
@@ -3169,7 +3181,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-01T06:54:21Z",
+      "updatedAt": "2026-12-25T11:55:03Z",
       "createdAt": "2026-08-19T02:16:52Z",
       "headRef": "atk_fix",
       "labels": []
@@ -3229,7 +3241,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-09-02T14:45:09Z",
+      "updatedAt": "2026-12-25T07:52:03Z",
       "createdAt": "2026-08-15T02:18:59Z",
       "headRef": "chw",
       "labels": []
@@ -3673,7 +3685,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-06-30T20:39:00Z",
+      "updatedAt": "2026-12-25T07:49:01Z",
       "createdAt": "2026-06-17T08:56:31Z",
       "headRef": "test",
       "labels": []
@@ -3769,7 +3781,7 @@
       "status": "merged",
       "statusText": "已合入",
       "mergedAt": "2026-12-24T02:43:18Z",
-      "updatedAt": "2026-12-24T02:43:18Z",
+      "updatedAt": "2026-12-25T05:46:48Z",
       "createdAt": "2026-12-23T03:27:18Z",
       "headRef": "issue1601_main",
       "labels": []
@@ -3781,7 +3793,7 @@
       "status": "merged",
       "statusText": "已合入",
       "mergedAt": "2026-12-24T02:43:08Z",
-      "updatedAt": "2026-12-24T02:43:08Z",
+      "updatedAt": "2026-12-25T05:46:48Z",
       "createdAt": "2026-12-23T03:26:19Z",
       "headRef": "issue1601_v2612",
       "labels": []
