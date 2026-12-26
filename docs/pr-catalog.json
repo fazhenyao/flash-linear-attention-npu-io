@@ -1,9 +1,45 @@
 {
-  "generatedAt": "2026-12-26T11:40:08+08:00",
+  "generatedAt": "2026-12-26T20:02:44+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1064,
+  "total": 1068,
   "items": [
+    {
+      "number": 1778,
+      "title": "fix: 提高 A5 ChunkKdaBwdV2 同缓存反向扫描与参数归约精度",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1778",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-26T10:35:14Z",
+      "createdAt": "2026-12-26T10:16:02Z",
+      "headRef": "fix/1569-kda-bwd-scan",
+      "labels": []
+    },
+    {
+      "number": 1777,
+      "title": "fix: 保留 A5 ChunkKdaFwd V1 和 C64 V2 的 FP32 终态精度",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1777",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-26T10:35:06Z",
+      "createdAt": "2026-12-26T10:15:57Z",
+      "headRef": "fix/1570-1571-kda-fp32-state",
+      "labels": []
+    },
+    {
+      "number": 1775,
+      "title": "[Feature][A2/A3] 实现 flashgdn_fwd chunk prefill 与 Head 维度切分\n",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1775",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-26T11:34:45Z",
+      "createdAt": "2026-12-26T07:22:52Z",
+      "headRef": "rival/h82",
+      "labels": []
+    },
     {
       "number": 1774,
       "title": "feat(gdn): 新增 A2 RecoverSSM 状态提交与卷积历史压缩融合算子",
@@ -47,7 +83,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-25T04:11:22Z",
+      "updatedAt": "2026-12-26T09:25:20Z",
       "createdAt": "2026-12-25T03:45:36Z",
       "headRef": "fix/1568-fp32-state",
       "labels": []
@@ -59,7 +95,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-25T04:04:01Z",
+      "updatedAt": "2026-12-26T09:18:51Z",
       "createdAt": "2026-12-25T03:10:13Z",
       "headRef": "fix/1559-kda-reference",
       "labels": []
@@ -71,7 +107,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-25T04:52:24Z",
+      "updatedAt": "2026-12-26T09:09:54Z",
       "createdAt": "2026-12-25T03:10:06Z",
       "headRef": "fix/1555-wide-tail",
       "labels": []
@@ -83,7 +119,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-25T10:15:40Z",
+      "updatedAt": "2026-12-26T10:18:58Z",
       "createdAt": "2026-12-25T02:59:13Z",
       "headRef": "gdn2",
       "labels": []
@@ -131,7 +167,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T02:58:19Z",
+      "updatedAt": "2026-12-26T10:31:33Z",
       "createdAt": "2026-12-24T15:37:08Z",
       "headRef": "perf/kda-fused-h2u1",
       "labels": []
@@ -383,7 +419,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T07:30:01Z",
+      "updatedAt": "2026-12-26T09:21:50Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -491,7 +527,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-18T07:30:56Z",
+      "updatedAt": "2026-12-26T10:55:17Z",
       "createdAt": "2026-12-16T03:31:22Z",
       "headRef": "fix/causal-conv1d-null-block-sentinel",
       "labels": []
@@ -647,7 +683,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T09:59:29Z",
+      "updatedAt": "2026-12-26T09:31:52Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
       "labels": []
@@ -3760,6 +3796,18 @@
       "updatedAt": "2026-06-30T20:39:09Z",
       "createdAt": "2026-06-03T07:10:32Z",
       "headRef": "github-cherry-zhang-e-old-dqkwg",
+      "labels": []
+    },
+    {
+      "number": 1776,
+      "title": "ci: Daily 和 Release 编包默认使用容器内全部可用 CPU 核",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1776",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-26T09:15:11Z",
+      "updatedAt": "2026-12-26T09:15:11Z",
+      "createdAt": "2026-12-26T09:00:46Z",
+      "headRef": "ci/publish-all-available-cpus",
       "labels": []
     },
     {
