@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:11:47+08:00",
+  "generatedAt": "2026-12-27T20:16:16+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
   "total": 1070,
@@ -119,7 +119,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T10:18:58Z",
+      "updatedAt": "2026-12-27T07:13:21Z",
       "createdAt": "2026-12-25T02:59:13Z",
       "headRef": "gdn2",
       "labels": []
@@ -359,7 +359,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T03:41:44Z",
+      "updatedAt": "2026-12-27T11:48:43Z",
       "createdAt": "2026-12-20T11:55:52Z",
       "headRef": "codex/flash-kda-fwd-inner",
       "labels": []
@@ -1076,12 +1076,12 @@
     },
     {
       "number": 1438,
-      "title": "perf: add W-free chunk32 fused KDA backward V2 route",
+      "title": "perf(kda): fuse AscendC chunk32 backward with FP32 dH and variable-length support",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1438",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T17:14:33Z",
+      "updatedAt": "2026-12-27T05:13:31Z",
       "createdAt": "2026-11-29T16:46:22Z",
       "headRef": "feat/chunk-kda-bwd-fused-l0",
       "labels": []
