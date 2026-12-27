@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-26T20:02:44+08:00",
+  "generatedAt": "2026-12-27T11:11:47+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1068,
+  "total": 1070,
   "items": [
     {
       "number": 1778,
-      "title": "fix: 提高 A5 ChunkKdaBwdV2 同缓存反向扫描与参数归约精度",
+      "title": "fix: 提高 A5 ChunkKdaBwdV2 反向扫描与参数梯度精度",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1778",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T10:35:14Z",
+      "updatedAt": "2026-12-26T17:46:46Z",
       "createdAt": "2026-12-26T10:16:02Z",
       "headRef": "fix/1569-kda-bwd-scan",
       "labels": []
@@ -23,7 +23,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T10:35:06Z",
+      "updatedAt": "2026-12-26T16:24:44Z",
       "createdAt": "2026-12-26T10:15:57Z",
       "headRef": "fix/1570-1571-kda-fp32-state",
       "labels": []
@@ -35,7 +35,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T11:34:45Z",
+      "updatedAt": "2026-12-26T12:48:32Z",
       "createdAt": "2026-12-26T07:22:52Z",
       "headRef": "rival/h82",
       "labels": []
@@ -83,7 +83,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T09:25:20Z",
+      "updatedAt": "2026-12-26T18:17:23Z",
       "createdAt": "2026-12-25T03:45:36Z",
       "headRef": "fix/1568-fp32-state",
       "labels": []
@@ -167,7 +167,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T10:31:33Z",
+      "updatedAt": "2026-12-26T15:57:42Z",
       "createdAt": "2026-12-24T15:37:08Z",
       "headRef": "perf/kda-fused-h2u1",
       "labels": []
@@ -419,7 +419,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T09:21:50Z",
+      "updatedAt": "2026-12-26T16:32:20Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -985,7 +985,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T02:35:48Z",
+      "updatedAt": "2026-12-26T16:54:40Z",
       "createdAt": "2026-12-02T15:38:24Z",
       "headRef": "feat/chunk32-disable-recompute",
       "labels": []
@@ -1081,7 +1081,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-06T09:58:26Z",
+      "updatedAt": "2026-12-26T17:14:33Z",
       "createdAt": "2026-11-29T16:46:22Z",
       "headRef": "feat/chunk-kda-bwd-fused-l0",
       "labels": []
@@ -3796,6 +3796,30 @@
       "updatedAt": "2026-06-30T20:39:09Z",
       "createdAt": "2026-06-03T07:10:32Z",
       "headRef": "github-cherry-zhang-e-old-dqkwg",
+      "labels": []
+    },
+    {
+      "number": 1781,
+      "title": "feat(gdn): generalize Arch22 RecurrentGatedDeltaRule for K/V<=128, FP16/FP32/BF16, gk/gv, and state_v_first",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1781",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-26T16:07:34Z",
+      "updatedAt": "2026-12-26T16:07:34Z",
+      "createdAt": "2026-12-26T15:58:46Z",
+      "headRef": "feat/recurrent-gdn-generalize",
+      "labels": []
+    },
+    {
+      "number": 1779,
+      "title": "ci: Daily 构建包同步到 DevCloud 和 mirrors latest，回归通过后归档",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1779",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-26T14:20:32Z",
+      "updatedAt": "2026-12-26T16:35:27Z",
+      "createdAt": "2026-12-26T13:10:26Z",
+      "headRef": "ci/daily-staging-mirrors",
       "labels": []
     },
     {
