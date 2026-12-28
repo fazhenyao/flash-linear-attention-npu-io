@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-28T11:43:55+08:00",
+  "generatedAt": "2026-12-28T22:59:38+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1072,
+  "total": 1073,
   "items": [
+    {
+      "number": 1796,
+      "title": "ci: 将 ARM Daily 构建、冒烟和归档迁移到 179.183.5.2",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1796",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-28T14:38:59Z",
+      "createdAt": "2026-12-28T14:38:58Z",
+      "headRef": "ci/daily-arm-183-5-2",
+      "labels": []
+    },
     {
       "number": 1791,
       "title": "Flash kda cp superpod a3",
@@ -11,21 +23,9 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T02:36:43Z",
+      "updatedAt": "2026-12-28T13:16:54Z",
       "createdAt": "2026-12-28T02:36:30Z",
       "headRef": "flash_kda_cp_superpod_a3",
-      "labels": []
-    },
-    {
-      "number": 1782,
-      "title": "ci: Daily 优先完成商用分支冒烟，使用全部可用 NPU 并保留双分支 latest",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1782",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-28T03:42:27Z",
-      "createdAt": "2026-12-28T01:39:40Z",
-      "headRef": "ci/daily-main-in-latest",
       "labels": []
     },
     {
@@ -47,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T03:40:38Z",
+      "updatedAt": "2026-12-28T04:07:34Z",
       "createdAt": "2026-12-26T10:15:57Z",
       "headRef": "fix/1570-1571-kda-fp32-state",
       "labels": []
@@ -59,7 +59,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T12:48:32Z",
+      "updatedAt": "2026-12-28T13:52:31Z",
       "createdAt": "2026-12-26T07:22:52Z",
       "headRef": "rival/h82",
       "labels": []
@@ -143,7 +143,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T02:05:40Z",
+      "updatedAt": "2026-12-28T13:03:19Z",
       "createdAt": "2026-12-25T02:59:13Z",
       "headRef": "gdn2",
       "labels": []
@@ -191,7 +191,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T02:42:27Z",
+      "updatedAt": "2026-12-28T14:58:28Z",
       "createdAt": "2026-12-24T15:37:08Z",
       "headRef": "perf/kda-fused-h2u1",
       "labels": []
@@ -246,12 +246,12 @@
     },
     {
       "number": 1750,
-      "title": "perf(kda): 优化 A2/A3 ChunkKdaFwdPrepare 的 Raw 搬运与 Q/K 归一化流水",
+      "title": "perf(kda): 优化 A2/A3 kda正反向算子性能",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1750",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T17:04:39Z",
+      "updatedAt": "2026-12-28T09:15:17Z",
       "createdAt": "2026-12-23T17:04:37Z",
       "headRef": "perf/kda-prepare-arch22",
       "labels": []
@@ -275,7 +275,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T01:47:00Z",
+      "updatedAt": "2026-12-28T14:58:40Z",
       "createdAt": "2026-12-22T08:55:40Z",
       "headRef": "fix/causal_conv1d_bwd-fp32-reduction",
       "labels": []
@@ -443,21 +443,9 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T03:33:20Z",
+      "updatedAt": "2026-12-28T10:52:31Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
-      "labels": []
-    },
-    {
-      "number": 1686,
-      "title": "feat(gdn): 支持 A2/A3 C32、C16 融合前向与 FP32 训练",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1686",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-28T01:46:23Z",
-      "createdAt": "2026-12-17T02:12:36Z",
-      "headRef": "feat/gdn-c16-training",
       "labels": []
     },
     {
@@ -527,7 +515,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-23T08:12:44Z",
+      "updatedAt": "2026-12-28T09:15:31Z",
       "createdAt": "2026-12-16T08:12:07Z",
       "headRef": "codex/kda-v2-routing-1589-v26.12.0",
       "labels": []
@@ -707,7 +695,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T02:02:29Z",
+      "updatedAt": "2026-12-28T09:15:26Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
       "labels": []
@@ -1009,7 +997,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T02:45:04Z",
+      "updatedAt": "2026-12-28T14:44:13Z",
       "createdAt": "2026-12-02T15:38:24Z",
       "headRef": "feat/chunk32-disable-recompute",
       "labels": []
@@ -3823,6 +3811,18 @@
       "labels": []
     },
     {
+      "number": 1782,
+      "title": "ci: Daily 优先完成商用分支冒烟，使用全部可用 NPU 并保留双分支 latest",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1782",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-28T03:43:58Z",
+      "updatedAt": "2026-12-28T03:43:58Z",
+      "createdAt": "2026-12-28T01:39:40Z",
+      "headRef": "ci/daily-main-in-latest",
+      "labels": []
+    },
+    {
       "number": 1781,
       "title": "feat(gdn): generalize Arch22 RecurrentGatedDeltaRule for K/V<=128, FP16/FP32/BF16, gk/gv, and state_v_first",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1781",
@@ -4120,6 +4120,18 @@
       "updatedAt": "2026-12-17T14:55:38Z",
       "createdAt": "2026-12-17T03:04:10Z",
       "headRef": "codex/kda-fla-compat-25cases-20261216",
+      "labels": []
+    },
+    {
+      "number": 1686,
+      "title": "feat(gdn): 支持 A2/A3 C32、C16 融合前向与 FP32 训练",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1686",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-28T11:43:04Z",
+      "updatedAt": "2026-12-28T11:43:05Z",
+      "createdAt": "2026-12-17T02:12:36Z",
+      "headRef": "feat/gdn-c16-training",
       "labels": []
     },
     {
