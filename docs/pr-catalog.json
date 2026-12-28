@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2026-12-27T20:16:16+08:00",
+  "generatedAt": "2026-12-28T11:43:55+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1070,
+  "total": 1072,
   "items": [
+    {
+      "number": 1791,
+      "title": "Flash kda cp superpod a3",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1791",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-28T02:36:43Z",
+      "createdAt": "2026-12-28T02:36:30Z",
+      "headRef": "flash_kda_cp_superpod_a3",
+      "labels": []
+    },
+    {
+      "number": 1782,
+      "title": "ci: Daily 优先完成商用分支冒烟，使用全部可用 NPU 并保留双分支 latest",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1782",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-28T03:42:27Z",
+      "createdAt": "2026-12-28T01:39:40Z",
+      "headRef": "ci/daily-main-in-latest",
+      "labels": []
+    },
     {
       "number": 1778,
       "title": "fix: 提高 A5 ChunkKdaBwdV2 反向扫描与参数梯度精度",
@@ -23,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T16:24:44Z",
+      "updatedAt": "2026-12-28T03:40:38Z",
       "createdAt": "2026-12-26T10:15:57Z",
       "headRef": "fix/1570-1571-kda-fp32-state",
       "labels": []
@@ -119,7 +143,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-27T07:13:21Z",
+      "updatedAt": "2026-12-28T02:05:40Z",
       "createdAt": "2026-12-25T02:59:13Z",
       "headRef": "gdn2",
       "labels": []
@@ -167,7 +191,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T15:57:42Z",
+      "updatedAt": "2026-12-28T02:42:27Z",
       "createdAt": "2026-12-24T15:37:08Z",
       "headRef": "perf/kda-fused-h2u1",
       "labels": []
@@ -414,12 +438,12 @@
     },
     {
       "number": 1688,
-      "title": "feat: 支持 ChunkFwdH、DHU 与 GDN 反向四段式 <<<>>> 直调",
+      "title": "feat: 支持 KDA / GDN 正反向 <<<>>> 直调",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1688",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T16:32:20Z",
+      "updatedAt": "2026-12-28T03:33:20Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -431,7 +455,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-17T02:12:37Z",
+      "updatedAt": "2026-12-28T01:46:23Z",
       "createdAt": "2026-12-17T02:12:36Z",
       "headRef": "feat/gdn-c16-training",
       "labels": []
@@ -611,7 +635,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-25T19:05:27Z",
+      "updatedAt": "2026-12-28T02:24:23Z",
       "createdAt": "2026-12-14T02:46:02Z",
       "headRef": "codex/kda-finalize-band-balance-1312",
       "labels": []
@@ -683,7 +707,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T09:31:52Z",
+      "updatedAt": "2026-12-28T02:02:29Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
       "labels": []
@@ -985,7 +1009,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T16:54:40Z",
+      "updatedAt": "2026-12-28T02:45:04Z",
       "createdAt": "2026-12-02T15:38:24Z",
       "headRef": "feat/chunk32-disable-recompute",
       "labels": []
@@ -1081,7 +1105,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-27T05:13:31Z",
+      "updatedAt": "2026-12-27T13:46:45Z",
       "createdAt": "2026-11-29T16:46:22Z",
       "headRef": "feat/chunk-kda-bwd-fused-l0",
       "labels": []
