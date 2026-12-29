@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-28T22:59:38+08:00",
+  "generatedAt": "2026-12-29T13:08:22+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1073,
+  "total": 1074,
   "items": [
     {
-      "number": 1796,
-      "title": "ci: 将 ARM Daily 构建、冒烟和归档迁移到 179.183.5.2",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1796",
+      "number": 1797,
+      "title": "fix(chunk_fwd_h): refine A2 CP pipeline synchronization",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1797",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T14:38:59Z",
-      "createdAt": "2026-12-28T14:38:58Z",
-      "headRef": "ci/daily-arm-183-5-2",
+      "updatedAt": "2026-12-29T01:16:56Z",
+      "createdAt": "2026-12-29T01:16:44Z",
+      "headRef": "main",
       "labels": []
     },
     {
@@ -23,7 +23,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T13:16:54Z",
+      "updatedAt": "2026-12-29T00:34:09Z",
       "createdAt": "2026-12-28T02:36:30Z",
       "headRef": "flash_kda_cp_superpod_a3",
       "labels": []
@@ -35,7 +35,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T17:46:46Z",
+      "updatedAt": "2026-12-29T03:39:34Z",
       "createdAt": "2026-12-26T10:16:02Z",
       "headRef": "fix/1569-kda-bwd-scan",
       "labels": []
@@ -47,7 +47,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T04:07:34Z",
+      "updatedAt": "2026-12-29T03:39:19Z",
       "createdAt": "2026-12-26T10:15:57Z",
       "headRef": "fix/1570-1571-kda-fp32-state",
       "labels": []
@@ -66,12 +66,12 @@
     },
     {
       "number": 1774,
-      "title": "feat(gdn): 新增 A2 RecoverSSM 状态提交与卷积历史压缩融合算子",
+      "title": "feat(gdn): 新增 A2/A5 RecoverSSM 状态提交与卷积历史压缩融合算子",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1774",
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T01:37:16Z",
+      "updatedAt": "2026-12-29T02:30:08Z",
       "createdAt": "2026-12-26T01:30:21Z",
       "headRef": "gdn_recoverssm",
       "labels": []
@@ -107,7 +107,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T18:17:23Z",
+      "updatedAt": "2026-12-29T03:39:29Z",
       "createdAt": "2026-12-25T03:45:36Z",
       "headRef": "fix/1568-fp32-state",
       "labels": []
@@ -119,7 +119,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T09:18:51Z",
+      "updatedAt": "2026-12-29T03:39:13Z",
       "createdAt": "2026-12-25T03:10:13Z",
       "headRef": "fix/1559-kda-reference",
       "labels": []
@@ -131,7 +131,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T09:09:54Z",
+      "updatedAt": "2026-12-29T03:39:10Z",
       "createdAt": "2026-12-25T03:10:06Z",
       "headRef": "fix/1555-wide-tail",
       "labels": []
@@ -191,7 +191,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T14:58:28Z",
+      "updatedAt": "2026-12-29T03:36:38Z",
       "createdAt": "2026-12-24T15:37:08Z",
       "headRef": "perf/kda-fused-h2u1",
       "labels": []
@@ -275,7 +275,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T14:58:40Z",
+      "updatedAt": "2026-12-28T15:25:27Z",
       "createdAt": "2026-12-22T08:55:40Z",
       "headRef": "fix/causal_conv1d_bwd-fp32-reduction",
       "labels": []
@@ -443,7 +443,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T10:52:31Z",
+      "updatedAt": "2026-12-29T04:47:52Z",
       "createdAt": "2026-12-17T07:11:09Z",
       "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
@@ -470,18 +470,6 @@
       "updatedAt": "2026-12-16T10:28:14Z",
       "createdAt": "2026-12-16T10:28:14Z",
       "headRef": "codex/gdn-chunk64-bht",
-      "labels": []
-    },
-    {
-      "number": 1676,
-      "title": "fix(ci): 修复 fork PR 首次算子检视被跳过的问题",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1676",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-16T09:26:21Z",
-      "createdAt": "2026-12-16T09:26:19Z",
-      "headRef": "ci/fix-fork-review-signal",
       "labels": []
     },
     {
@@ -515,7 +503,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T09:15:31Z",
+      "updatedAt": "2026-12-29T04:30:47Z",
       "createdAt": "2026-12-16T08:12:07Z",
       "headRef": "codex/kda-v2-routing-1589-v26.12.0",
       "labels": []
@@ -539,7 +527,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T10:55:17Z",
+      "updatedAt": "2026-12-29T03:39:57Z",
       "createdAt": "2026-12-16T03:31:22Z",
       "headRef": "fix/causal-conv1d-null-block-sentinel",
       "labels": []
@@ -623,7 +611,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T02:24:23Z",
+      "updatedAt": "2026-12-29T05:03:56Z",
       "createdAt": "2026-12-14T02:46:02Z",
       "headRef": "codex/kda-finalize-band-balance-1312",
       "labels": []
@@ -647,7 +635,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T02:46:28Z",
+      "updatedAt": "2026-12-29T04:00:12Z",
       "createdAt": "2026-12-13T16:18:06Z",
       "headRef": "fix/atk-kda-smoke-prior-state",
       "labels": []
@@ -659,7 +647,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T02:46:38Z",
+      "updatedAt": "2026-12-29T04:00:10Z",
       "createdAt": "2026-12-13T16:08:17Z",
       "headRef": "fix/atk-kda-gate-domain",
       "labels": []
@@ -695,7 +683,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T09:15:26Z",
+      "updatedAt": "2026-12-29T03:23:45Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
       "labels": []
@@ -997,7 +985,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-28T14:44:13Z",
+      "updatedAt": "2026-12-28T20:08:31Z",
       "createdAt": "2026-12-02T15:38:24Z",
       "headRef": "feat/chunk32-disable-recompute",
       "labels": []
@@ -1093,7 +1081,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-27T13:46:45Z",
+      "updatedAt": "2026-12-28T20:42:38Z",
       "createdAt": "2026-11-29T16:46:22Z",
       "headRef": "feat/chunk-kda-bwd-fused-l0",
       "labels": []
@@ -3811,6 +3799,18 @@
       "labels": []
     },
     {
+      "number": 1796,
+      "title": "ci: 将默认 ARM Runner 替换为 179.183.5.2",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1796",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-28T15:04:59Z",
+      "updatedAt": "2026-12-28T15:04:59Z",
+      "createdAt": "2026-12-28T14:38:58Z",
+      "headRef": "ci/daily-arm-183-5-2",
+      "labels": []
+    },
+    {
       "number": 1782,
       "title": "ci: Daily 优先完成商用分支冒烟，使用全部可用 NPU 并保留双分支 latest",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1782",
@@ -4156,6 +4156,18 @@
       "updatedAt": "2026-12-16T14:56:26Z",
       "createdAt": "2026-12-16T14:41:04Z",
       "headRef": "ci/daily-v26.12.0",
+      "labels": []
+    },
+    {
+      "number": 1676,
+      "title": "fix(ci): 修复 fork PR 首次算子检视被跳过的问题",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1676",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-29T03:01:24Z",
+      "updatedAt": "2026-12-29T03:01:24Z",
+      "createdAt": "2026-12-16T09:26:19Z",
+      "headRef": "ci/fix-fork-review-signal",
       "labels": []
     },
     {
