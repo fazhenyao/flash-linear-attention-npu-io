@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-30T11:58:30+08:00",
+  "generatedAt": "2026-12-30T21:18:18+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1082,
+  "total": 1084,
   "items": [
+    {
+      "number": 1812,
+      "title": "fix(gdn): use CAST_RINT for A5 bwd finalize and align Stage8 FP32 contract",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1812",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-30T08:34:06Z",
+      "createdAt": "2026-12-30T07:32:04Z",
+      "headRef": "fla_issue_1798_1556",
+      "labels": []
+    },
     {
       "number": 1808,
       "title": "feat(a6): complete Ascend960DT support for non-sunset operators outside PR #1804",
@@ -50,7 +62,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T03:46:40Z",
+      "updatedAt": "2026-12-30T13:16:01Z",
       "createdAt": "2026-12-29T12:40:38Z",
       "headRef": "perf/a6-forward-ops-opt",
       "labels": []
@@ -113,7 +125,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T01:24:48Z",
+      "updatedAt": "2026-12-30T07:04:45Z",
       "createdAt": "2026-12-28T02:36:30Z",
       "headRef": "flash_kda_cp_superpod_a3",
       "labels": []
@@ -149,7 +161,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-29T06:21:09Z",
+      "updatedAt": "2026-12-30T12:07:40Z",
       "createdAt": "2026-12-26T07:22:52Z",
       "headRef": "rival/h82",
       "labels": []
@@ -161,7 +173,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T03:44:04Z",
+      "updatedAt": "2026-12-30T12:19:27Z",
       "createdAt": "2026-12-26T01:30:21Z",
       "headRef": "gdn_recoverssm",
       "labels": []
@@ -281,7 +293,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-29T13:30:53Z",
+      "updatedAt": "2026-12-30T13:08:25Z",
       "createdAt": "2026-12-24T15:37:08Z",
       "headRef": "perf/kda-fused-h2u1",
       "labels": []
@@ -293,7 +305,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-24T11:02:02Z",
+      "updatedAt": "2026-12-30T07:20:59Z",
       "createdAt": "2026-12-24T08:35:11Z",
       "headRef": "fix/static-kernel-tiling-access",
       "labels": []
@@ -353,7 +365,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T02:06:40Z",
+      "updatedAt": "2026-12-30T04:16:24Z",
       "createdAt": "2026-12-23T08:44:21Z",
       "headRef": "performance_optimization_for_RecurrentGDN",
       "labels": []
@@ -377,7 +389,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-26T02:20:09Z",
+      "updatedAt": "2026-12-30T08:57:51Z",
       "createdAt": "2026-12-22T07:39:38Z",
       "headRef": "perf/kda-recoverssm-a2-a5-opt",
       "labels": []
@@ -527,18 +539,6 @@
       "labels": []
     },
     {
-      "number": 1688,
-      "title": "feat: 支持 KDA / GDN 正反向 <<<>>> 直调",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1688",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-29T18:02:52Z",
-      "createdAt": "2026-12-17T07:11:09Z",
-      "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
-      "labels": []
-    },
-    {
       "number": 1682,
       "title": "fix(kda): align arch22 Prepare WY RHS with fla-org Triton",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1682",
@@ -605,7 +605,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-29T09:20:17Z",
+      "updatedAt": "2026-12-30T08:54:28Z",
       "createdAt": "2026-12-16T03:31:31Z",
       "headRef": "codex/gdn-soft-partition-squash",
       "labels": []
@@ -1159,7 +1159,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T01:42:24Z",
+      "updatedAt": "2026-12-30T13:09:02Z",
       "createdAt": "2026-11-29T16:46:22Z",
       "headRef": "feat/chunk-kda-bwd-fused-l0",
       "labels": []
@@ -3877,6 +3877,18 @@
       "labels": []
     },
     {
+      "number": 1810,
+      "title": "ci: 缓存 Daily CPU 安装依赖并逐包离线验证",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1810",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-30T07:45:54Z",
+      "updatedAt": "2026-12-30T07:45:55Z",
+      "createdAt": "2026-12-30T07:03:38Z",
+      "headRef": "ci/daily-cpu-wheel-cache",
+      "labels": []
+    },
+    {
       "number": 1809,
       "title": "ci: 拆分商用与主线 Daily，支持三机并行编包及只读依赖缓存",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1809",
@@ -4198,6 +4210,18 @@
       "updatedAt": "2026-12-17T08:53:14Z",
       "createdAt": "2026-12-17T08:22:39Z",
       "headRef": "ci/a2-runner-176-33",
+      "labels": []
+    },
+    {
+      "number": 1688,
+      "title": "feat: 支持 KDA / GDN 正反向 <<<>>> 直调",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1688",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-30T07:41:35Z",
+      "updatedAt": "2026-12-30T07:41:35Z",
+      "createdAt": "2026-12-17T07:11:09Z",
+      "headRef": "tmp/gdn-bwd-direct-a2-a5-20261217",
       "labels": []
     },
     {
