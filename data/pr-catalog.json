@@ -1,9 +1,33 @@
 {
-  "generatedAt": "2026-12-30T21:18:18+08:00",
+  "generatedAt": "2026-12-31T12:07:17+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1084,
+  "total": 1087,
   "items": [
+    {
+      "number": 1822,
+      "title": "fix(ci): 根据公开 ACLNN 接口和依赖关系解析增量构建目标",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1822",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T03:25:09Z",
+      "createdAt": "2026-12-31T03:13:32Z",
+      "headRef": "fix/ci-kda-fused-build-target-1761",
+      "labels": []
+    },
+    {
+      "number": 1816,
+      "title": "fix(gdn): use tiling macros for static kernel compilation",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1816",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T03:52:24Z",
+      "createdAt": "2026-12-31T02:50:05Z",
+      "headRef": "fix/static-kernel-tiling",
+      "labels": []
+    },
     {
       "number": 1812,
       "title": "fix(gdn): use CAST_RINT for A5 bwd finalize and align Stage8 FP32 contract",
@@ -62,7 +86,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T13:16:01Z",
+      "updatedAt": "2026-12-30T13:39:38Z",
       "createdAt": "2026-12-29T12:40:38Z",
       "headRef": "perf/a6-forward-ops-opt",
       "labels": []
@@ -161,7 +185,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T12:07:40Z",
+      "updatedAt": "2026-12-31T01:31:47Z",
       "createdAt": "2026-12-26T07:22:52Z",
       "headRef": "rival/h82",
       "labels": []
@@ -173,7 +197,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T12:19:27Z",
+      "updatedAt": "2026-12-30T14:17:17Z",
       "createdAt": "2026-12-26T01:30:21Z",
       "headRef": "gdn_recoverssm",
       "labels": []
@@ -293,7 +317,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T13:08:25Z",
+      "updatedAt": "2026-12-31T03:22:08Z",
       "createdAt": "2026-12-24T15:37:08Z",
       "headRef": "perf/kda-fused-h2u1",
       "labels": []
@@ -593,7 +617,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-29T05:31:25Z",
+      "updatedAt": "2026-12-31T03:33:31Z",
       "createdAt": "2026-12-16T08:12:07Z",
       "headRef": "codex/kda-v2-routing-1589-v26.12.0",
       "labels": []
@@ -683,18 +707,6 @@
       "labels": []
     },
     {
-      "number": 1621,
-      "title": "fix(kda): 缓解饱和 safe gate 下 Finalize 的 FP32 分带乘积溢出",
-      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1621",
-      "status": "open",
-      "statusText": "未合入",
-      "mergedAt": null,
-      "updatedAt": "2026-12-29T05:03:56Z",
-      "createdAt": "2026-12-14T02:46:02Z",
-      "headRef": "codex/kda-finalize-band-balance-1312",
-      "labels": []
-    },
-    {
       "number": 1619,
       "title": "fix: stabilize A5 chunk_kda_bwd_prepare dq_raw precision",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1619",
@@ -761,7 +773,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-29T10:39:58Z",
+      "updatedAt": "2026-12-31T03:33:43Z",
       "createdAt": "2026-12-11T06:10:38Z",
       "headRef": "codex/kda-v2-routing-1589",
       "labels": []
@@ -1159,7 +1171,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T13:09:02Z",
+      "updatedAt": "2026-12-31T03:18:32Z",
       "createdAt": "2026-11-29T16:46:22Z",
       "headRef": "feat/chunk-kda-bwd-fused-l0",
       "labels": []
@@ -3877,6 +3889,18 @@
       "labels": []
     },
     {
+      "number": 1815,
+      "title": "ci: 移除商分 Daily 的 GitHub 定时触发，保留外部与手动调度",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1815",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-31T03:44:38Z",
+      "updatedAt": "2026-12-31T03:44:38Z",
+      "createdAt": "2026-12-31T02:05:29Z",
+      "headRef": "ci/version-daily-dispatch-only",
+      "labels": []
+    },
+    {
       "number": 1810,
       "title": "ci: 缓存 Daily CPU 安装依赖并逐包离线验证",
       "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1810",
@@ -4654,6 +4678,18 @@
       "updatedAt": "2026-12-15T12:18:39Z",
       "createdAt": "2026-12-14T09:07:23Z",
       "headRef": "woey/a6-gdn-bwd-gva16",
+      "labels": []
+    },
+    {
+      "number": 1621,
+      "title": "fix(kda): 缓解饱和 safe gate 下 Finalize 的 FP32 分带乘积溢出",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1621",
+      "status": "merged",
+      "statusText": "已合入",
+      "mergedAt": "2026-12-31T02:46:03Z",
+      "updatedAt": "2026-12-31T02:46:03Z",
+      "createdAt": "2026-12-14T02:46:02Z",
+      "headRef": "codex/kda-finalize-band-balance-1312",
       "labels": []
     },
     {
