@@ -1,9 +1,21 @@
 {
-  "generatedAt": "2026-12-31T21:36:44+08:00",
+  "generatedAt": "2027-01-01T12:25:32+08:00",
   "sourceRepo": "flashserve/flash-linear-attention-npu",
   "rule": "仅包含已合入 PR 和仍开放 PR；关闭且未合入的 PR 不进入候选池。",
-  "total": 1088,
+  "total": 1089,
   "items": [
+    {
+      "number": 1824,
+      "title": "[WIP] perf(recurrent_kda): parallelize along V dimension for low B*H",
+      "url": "https://github.com/flashserve/flash-linear-attention-npu/pull/1824",
+      "status": "open",
+      "statusText": "未合入",
+      "mergedAt": null,
+      "updatedAt": "2026-12-31T18:11:16Z",
+      "createdAt": "2026-12-31T18:11:14Z",
+      "headRef": "perf/recurrent_kda-opt",
+      "labels": []
+    },
     {
       "number": 1816,
       "title": "fix(gdn): use tiling macros for static kernel compilation",
@@ -137,7 +149,7 @@
       "status": "open",
       "statusText": "未合入",
       "mergedAt": null,
-      "updatedAt": "2026-12-30T07:04:45Z",
+      "updatedAt": "2027-01-01T02:58:26Z",
       "createdAt": "2026-12-28T02:36:30Z",
       "headRef": "flash_kda_cp_superpod_a3",
       "labels": []
